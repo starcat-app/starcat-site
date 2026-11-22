@@ -8,7 +8,7 @@ All notable changes to Starcat are summarized here for release notes.
 
 - Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.
 - Profile language mix: The sidebar shows a language distribution bar with names and percentages on hover, sharing statistics with profile share cards.
-- Contribution lawn styles: Click the sidebar lawn to cycle through effects or off, across the full year and the last 30, 60 or 90 days, with daily hover details.
+- Contribution graph: Click the sidebar graph to switch effects or turn it off. View the full year or the past 30, 60, or 90 days, and hover over a day for commit, pull request, review, and issue counts.
 
   ![20261118030356_NpdNjvvb](https://cdn.dong4j.site/source/image/20261118030356_NpdNjvvb.webp)
 
@@ -18,11 +18,11 @@ All notable changes to Starcat are summarized here for release notes.
 - Runtime downloads: Download and configure Codex, DeepSeek Harness, and CodebaseMemory from Settings, with mirror downloads, update badges, and progress; installation continues after leaving Settings, with progress and stop controls in the status panel.
 - Issue AI summaries: Open the summary panel in an issue to read a streaming Markdown summary; generation continues when hidden or you switch Issues, and reopening restores progress or results.
 - Free source tools: Repository context packing, CodeFlow, and CodebaseMemory code graphs no longer require Pro, with existing repository and runtime limits retained.
-- Linux.do discovery: Browse verified open-source projects promoted on Linux.do, see provenance badges across repository lists, and open original discussions from repository details.
+- Linux.do discovery: Browse verified open-source projects by page, identify their source in other repository lists, and open the original Linux.do discussion from repository details.
 - Quick search across lists: Expand the middle-column search field to find repositories and activity across Manage, Explore, notifications, and more.
-- Repository license filters: Select multiple licenses in the main window and combine them with other filters, with consistent pagination, project counts, and cached results.
+- Repository license filters: Combine multiple licenses with other filters in the main window. Open a license from repository details or search results to see its rights and obligations.
 - Unstar data cleanup: Before unstarring, see which notes and tags will be deleted; library repositories can optionally leave the knowledge base, with a clear warning.
-- Daily Radar: A new reading workspace for daily reports by topic categories, with edition calendar navigation and per-category badges; each report gets a locally generated abstract cover, and loading shows skeleton placeholders.
+- Daily Radar: Browse current and past reports by topic and switch dates with the edition calendar. Turn topics on or off in Settings. Each report has a locally generated cover.
 - Daily Radar report sharing: Create a public link to a report and cover, with copy and system sharing built in; existing links are restored after restarting and reused across users.
 
   ![20261118030628_up6kgpH0](https://cdn.dong4j.site/source/image/20261118030628_up6kgpH0.webp)
@@ -30,9 +30,8 @@ All notable changes to Starcat are summarized here for release notes.
 - Weekly AI Highlights: Browse the latest six weekly reports and fact-check specials, with summary playback, on-demand article images, source and repository details, and offline reading.
 - Follow Graph: Explore followers and following in a full-window graph, with profile cards, follow actions, and highlighted paths; expansion has no count limits, and rate limits show a local reset time.
 - Summary replay: Successful issue summaries are saved locally, so reopening the same issue after relaunch replays the summary and shows when it was generated.
-- Explore & Weekly source filters: Filter explore categories and Weekly by source preference, remembered across restarts.
+- Explore & Weekly source filters: Filter Explore categories and Weekly by source. Existing preferences carry over and are remembered across restarts.
 - Issues workspace: A list-detail workspace with search, filtering, and pagination; create issues with templates, AI drafting, and per-repository drafts, with details sharing comments, AI summaries, and translation.
-- Group icon choice: Create repository groups without a color dot by default, remove an existing group's dot while keeping its emoji, and switch back to a color at any time.
 - Smart Find: Describe what you need in natural language to find GitHub repositories you have not starred, with match reasons and evidence, progressive results, and follow-up searches.
 
   ![Starcat 2026-11-18 03.13.22](https://cdn.dong4j.site/source/image/20261118031321_iJ3oJm0s.webp)
@@ -55,42 +54,35 @@ All notable changes to Starcat are summarized here for release notes.
 
   ![20261118032115_sePJ7yIq](https://cdn.dong4j.site/source/image/20261118032115_sePJ7yIq.webp)
 
-- CLI and MCP operations: AI agents can work with repositories, notifications, releases, knowledge bases, and models; reading is on by default and writing is opt-in. The contract moves to v3, so update the CLI and app together.
+- CLI and MCP operations: AI agents can work with repositories, notifications, releases, knowledge bases, and models. Read access is on by default, and write access is opt-in. Update the app and CLI together for v3 compatibility. Cross-device connections use HTTP, so migrate old HTTPS addresses and connect over a trusted network.
+- Decision service: With write access enabled, Pro users can request structured decisions from a configured Jev or local Laya engine through the CLI, MCP, or HTTP. The HTTP endpoint is off by default.
 - GitHub account details: View achievements, organizations, and sponsorships in both directions, with clear notices for permission-limited information.
 
   ![20261118030509_9Tm9nFWf](https://cdn.dong4j.site/source/image/20261118030509_9Tm9nFWf.webp)
 
-- Markdown file previews: Read rendered Markdown, switch to source, expand the reader, or translate from the toolbar; same-repo links open in a new window by default, preserving existing preferences.
-- Saved-note indicators: Repository lists show a note icon and badge for saved notes.
-- Skill management workspace (Beta): Manage local Skills in a dedicated three-column window, with scanning, imports, and read-only previews.
+- File previews: Read Markdown, switch to source, expand the reader, or translate. Same-repository links open in a new window by default, with existing preferences preserved. The download window prefers a root README in the app language and lets you copy full GitHub file links.
+- Skill management workspace (Beta): Manage local Skills in a dedicated three-column window with directory scanning, change monitoring, local and GitHub imports, and read-only previews of content and files.
 - Skill updates and maintenance: Batch-check updates and review differences, with retries, version rollback, and safe uninstall.
 - Skill evaluation: Use SkillEvaluator to check structure, quality, agent compatibility, and static risks, with optional AI quality reviews, duplicate analysis, batch evaluation, and report export.
 - README image viewer: Click content images to browse them in a full-window viewer with zoom and fit controls; your reading position is restored when closed.
 - Combined activity filters: Combine multiple activity filters, select several options within a group, and keep the list, counts and detail navigation consistent.
-- Menu bar status panel: Left-click the Starcat menu bar icon to see sync, background tasks, and diagnostics. Right-click for the shortcut menu.
-- Tag relationship graph: Explore connections between tags and starred repositories, with search, neighbor highlighting, detail cards, and incremental loading.
+- Menu bar status panel: Left-click the Starcat menu bar icon to check sync, background tasks, and diagnostics, or pause and stop supported tasks. Right-click for the shortcut menu.
+- Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 
 ### Improvements
 
-- Daily Radar scrolling: Smoother scrolling through cards, past reports, and articles, with images still loaded on demand.
-- File download preview: Automatically opens the root README for the app language, falling back to README.md; when no README is available, prompts you to select a file to preview or download.
+- Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.
+- Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
 - Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.
-- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences; the Skill management overview also offers text-size controls and a Back to Top button.
-- Notes and AI panels: Edit and preview notes or review AI drafts in a detail overlay, expand the reader, or open a separate window with consistent panel layouts.
+- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences across the app.
+- Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.
 - Repository watch settings: Clearer subscription options and feedback, reauthorization guidance when permissions are missing, and refreshed counts after successful changes.
-- Global filter layout: Filters use compact single-row segments, with language multi-select chips that wrap and scroll.
-- Weekly filter layout: Colored chips for sources and thresholds, with filter counts moved into the panel to keep the toolbar stable.
-- Detail badges: Linux.do gains its brand icon, and all three entries share consistent capsule heights and hover feedback.
-- Linux.do branding: The sidebar and repository lists use the official mark, adapted to light and dark themes.
-- New-feature indicators: Followers, Following, Daily Radar, and Linux.do show a blue dot until first used.
 - Third-party dependencies: Upgrades database, image, Markdown, and analytics components with pinned versions for better stability and compatibility.
-- Release icon: The sidebar entry and timeline window title now share a wireframe package icon, matching the visual weight of neighboring navigation icons.
 - Workspaces and View menu: Smoother sidebar transitions, Local AI Logs moved to View, and fewer duplicate menu entries.
 - DeepSeek execution view: Shows reasoning and tool activity in order with streamed answers; completed runs collapse the process and show elapsed time.
 - Sidebar daily Star count: Shows a green `+N` badge next to the Starred label when repositories were starred today, counting only ones still starred and updating after in-app actions or synchronization.
-- Icon system overhaul: Sidebar, Settings, repository details, and workspaces share the unified Lucide set, with distinct marks for fork origin, recommendations, and more.
 - Similar-repository recommendations: Detail-page suggestions now use Starcat's own recommendation model on both distribution channels, without third-party recommendation services.
 - Recommendation model updates: New candidates are evaluated weekly and published after quality and availability checks; the current model stays in use when checks fail.
 - Knowledge Base model selection: Groups available chat models by provider in the workspace menu.
@@ -98,51 +90,30 @@ All notable changes to Starcat are summarized here for release notes.
 - README image loading: Shows a theme-aware placeholder while large images and GIFs load, then displays the image when ready to avoid long blank areas.
 - GitHub attachment caching: Saves loaded README images and GIFs locally for faster repeat viewing, with storage included in image-cache statistics and cleanup.
 - Settings redesign: Reorganizes configuration groups and navigation, unifies layouts, and brings account, privacy, and Pro benefits into a clearer structure; the Direct edition also streamlines screensaver and update-channel controls.
-- Insights header layout: Reduces empty space above both columns and keeps card heights aligned with their content.
-- Background task overview: Track indexing, downloads, and sync tasks from the status panel, with pause or stop controls; Runtime installation and prefetch progress are also included.
-- Status panel polish: Uses a thicker frosted background consistently across dark overview, usage, Local AI, and diagnostics cards, with shorter explanations of Local AI memory and automatic unloading.
 - Background organization entry: After closing repository grouping or tag organization, the middle column keeps showing the current phase and processed counts, with direct access to the task or results.
-- Background organization banner: Uses consistent icon actions in wide and narrow middle columns, keeps status on one line, and shows full action names on hover.
 - AI organization workspaces: Uses more compact windows for repository grouping and tag organization, lets long content scroll within each panel, and restores session options to their values when the window opened.
-- Localized organization status: Task states and actions cover all 17 interface languages, stay on one line in narrow columns, and show their full text on hover.
-- License filter chips: Match sidebar tags and color by obligation type, with full names on hover.
 - Narrow middle column: Hides auxiliary text such as the last sync time when space runs out, keeping search, filter, and refresh controls visible while the full text remains available on hover.
-- Summary panel polish: The launcher button highlights existing summaries in blue, the panel closes with Esc, and body scrolling no longer collides with the scrollbar.
 - Awesome source manager: Sources open from the list toolbar, with more compact cards. The panel keeps a fixed size as you work.
-- Awesome sort menu: Shares the unified menu styling with other middle-column lists.
-- License card: License badges in repository details and search now share one obligation-colored card listing rights and duties, with the official reference a tap away.
 - Beta updates: Direct prereleases are now called Beta versions, with one "Include Beta updates" switch in Settings; existing preferences carry over, and turning it off never downgrades the installed build.
 - Language support: Removes the Arabic interface language; the other 17 languages remain fully localized.
-- Daily Radar categories: Category names in the sidebar, reader, and settings follow the interface language, with per-category content toggles in Settings.
 - Global search indexing: Semantic search no longer waits for index maintenance, reducing search latency.
-- Search index status: The status label now says Index instead of Vector, with a clearer icon.
-- Repository Skill performance: Scanning and parsing for large collections no longer block the interface, keeping scrolling and detail switching responsive.
-- Repository Skill interface: Click anywhere on a row to open its preview, with compact tabs and clearer statuses; invalid Skills retain previews and scan diagnostics.
 - Account menu: Removes duplicate entries and places profile refresh beside its relative timestamp in a more compact account panel.
-- Daily Radar visuals: More cover styles and motion, cover-derived history colors, and carousel browsing for weekly cards.
-- Daily Radar reading: Article images no longer respond to context menus or dragging, so they do not interrupt reading.
-- Repository workspaces: Issues, repository Skills, and file downloads share consistent headers, search, and actions, with keyboard search focus and improved Escape behavior; the download window retains the repository owner's avatar and type-specific file icons.
 - List and detail transitions: Lists share alternating rows and hover feedback; details use loading skeletons and smooth transitions.
 - Explore performance: Cached catalogs restore at launch, loaded pages survive category switches, and details appear before remaining metadata loads.
-- Activity and notification presentation: Filters use consistent colored chips, and personal repository actions show the target repository avatar.
 - External Star alerts: Clicking the alert to sync immediately scrolls All Repositories to the top.
-- General preferences: Clearer descriptions with tooltips for key preferences, and Daily Picks settings grouped under detail behavior.
 
 ### Fixes
 
+- Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.
 - Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.
 - Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.
 - Note edit timestamps: Update only when note content changes; reading, status changes, and adding a repository to the knowledge base no longer count as edits.
-- File link copying: Copy the complete GitHub file-page URL from the preview for opening or sharing.
-- Tag readability: Clearer repository tags and Issue labels in light and dark themes, including pale labels and selected rows.
 - Awesome repository coverage: Projects linked through source-code icons in catalogs such as awesome-mac are now included, so refreshing reveals previously missing repositories.
 - Direct startup permissions: Avoids requesting App Store data access again after an import decision or once Direct has data, and fixes repeated container permission prompts on macOS 15.
 - Direct activation feedback: Shows a cooldown countdown and blocks duplicate submissions after rate limits, with clear messages for activation failures and failures to save credentials locally.
 - App version display: The status panel and About page show the actual build version instead of incorrectly displaying 1.0.0.
 - Workspace windows: Repeated panel toggles keep window dimensions stable, and long content stays within its panels.
 - Activity category counts: Restores cached counts when opening Activity and keeps them visible during background refreshes.
-- Commit activity dates: Shows fewer horizontal date labels in Repository Insights as chart width shrinks or text size grows, preventing overlap while preserving full dates on hover.
-- Daily Radar totals: Shows the report count beside All Topics in the sidebar, matching the Daily Radar entry.
 - Global search pagination: New queries start on the first page, scope changes preserve loaded results, and failed page loads can be retried without skipping results.
 - Search loading states: GitHub and Web searches show loading indicators until completion, with errors limited to the current search scope.
 - Search library status: Adding or removing a repository from the knowledge base stays reflected in search results after late responses, pagination, or scope changes.
@@ -153,15 +124,9 @@ All notable changes to Starcat are summarized here for release notes.
 - Undo Star cleanup: Immediate deletion now clears the entire Unstar history and refreshes related views.
 - Embedding error guidance: Connection and configuration issues show numbered recovery steps and open embedding settings directly, without email feedback.
 - Activity timeline: Reduces repeated processing of loaded comments while scrolling the middle column, improving responsiveness with longer notification lists.
-- Notification loading: Cached notifications fade in right away; otherwise a skeleton appears before the final result.
 - Unstarred repositories: Repositories no longer reappear in lists because of stale sync results or cached data after you unstar them.
-- Unstar confirmation: The single-card dialog uses a narrower width to avoid excessive empty space.
 - Stars sync: Prevents background grouping work from keeping refresh active; pending organization authorization writes are retried only after a manual refresh.
 - Unstarring deleted repositories: Unstarring no longer stops on a 404 when the repository has been removed from GitHub, and local state updates as expected.
-- AI organization tabs: Repository grouping and tag organization tabs keep a stable size as counts change, without shifting when switching states.
-- License filter popover: Keeps its size and options stable during repeated selections and clearing, while results and counts continue to update.
-- Middle-column menus: Sort, trending period, and notification filters now show a single dropdown arrow.
-- Weekly filter controls: The filter and sort dropdowns now share the same size instead of mismatched heights.
 - Self-hosted service connections: Saves addresses and keys only after a successful manual test; automatic checks only verify connections, and failures preserve the saved configuration.
 - External index connections: Saves Meilisearch and Qdrant connection drafts only after successful tests, preserving the saved connection if key storage fails.
 - External search credentials: After you edit a key or leave Settings, stale test results no longer overwrite saved credentials or enablement.
@@ -171,42 +136,38 @@ All notable changes to Starcat are summarized here for release notes.
 - Update window language: Framework controls use Sparkle's native translations; reopen the window after changing the language.
 - README images: Fixes missing images and GIFs in some light/dark theme picture sources.
 - README attachment images: Fixes images disappearing after temporary links expire, with existing cached pages repaired automatically.
-- AI reply panel: The AI reply panel no longer leaves a gap between its bottom edge and the status bar.
-- Awesome filter bar: The filter bar is realigned to the left-search, right-actions layout.
-- Label events: Fixed duplicated wording such as "added the label … label" in timeline text across 10 languages.
-- Explore preferences: Category and weekly source preferences set before upgrading are now preserved automatically.
 - Profile refresh: Fixes manual refreshes still showing cached profile data.
 - Insights navigation titles: Fixes navigation titles falling back to the system language.
 - Error recovery contact: Fixes the recovery contact not being shown in error messages.
-- Search Star feedback: Fixes missing loading feedback for Star actions in global search.
-- Daily Radar body: Fixes duplicated headings in report bodies.
-- Daily Radar badges: Fixes weekly topic timeline dates overlapping badges.
 - OpenSSF scores: Checks, radar charts, and known findings follow the app language, with concise messages when data cannot be read.
-- Global search window: Preserves the system window outline and correctly adapts between windowed and full-screen states.
 - Explore details: Late Star responses no longer overwrite the current details after switching repositories.
 - README text loading: Cached text becomes readable as soon as it is ready, without waiting for external images or videos, reducing blank loading time.
-- AI share link recovery: Existing share links and shared indicators are restored after restarting, avoiding duplicate link creation.
+- AI repository share links: Existing share links and shared status are restored after restarting, avoiding duplicate link creation.
 - Undo Star history: Initial loading shows skeleton placeholders, refresh or sort failures preserve the existing list, and background refreshes no longer replay entrance animations.
-- Weekly report display: Prevents the bottom of report content from being clipped so the ending remains fully readable.
 - Repository detail language: Statistics labels and dates consistently follow the app language, avoiding mixed-language presentation.
-- Daily Radar loading: Sidebar count refreshes and failures no longer interfere with report loading states or error messages.
 - License validation: Accepts fractional-second timestamps from the licensing service, preventing valid licenses from failing validation because of date parsing.
 
 ## 1.9.7-待发布
 
 ### New
 
-- Tag relationship graph: Explore connections between tags and starred repositories, with search, neighbor highlighting, detail cards, and incremental loading.
+- Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Skill evaluation: Use SkillEvaluator to check structure, quality, agent compatibility, and static risks, with optional AI quality reviews, duplicate analysis, batch evaluation, and report export.
+- Contribution breakdown: Hover over a day in the contribution graph for commit, pull request, review, and issue counts.
+- Decision service: With write access enabled, Pro users can request structured decisions from a configured Jev or local Laya engine through the CLI, MCP, or HTTP. The HTTP endpoint is off by default.
 
 ### Improvements
 
+- Cross-device connections: CLI and MCP connections now use HTTP. Migrate old HTTPS addresses, update the app and CLI together, and connect over a trusted network.
+- Linux.do lists: Load projects on demand for smoother browsing and filtering in large catalogs.
+- Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.
+- Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - File download preview: Automatically opens the root README for the app language, falling back to README.md; when no README is available, prompts you to select a file to preview or download.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
 - Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.
 - Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences; the Skill management overview also offers text-size controls and a Back to Top button.
-- Notes and AI panels: Edit and preview notes or review AI drafts in a detail overlay, expand the reader, or open a separate window with consistent panel layouts.
+- Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.
 - Diagnostic reports: Add a description, feature category, and occurrence time in a dedicated window, review available evidence, and export the report locally.
 - Daily Radar scrolling: Smoother scrolling through cards, past reports, and articles, with images still loaded on demand.
 - Repository workspace controls: Consistent search and header actions across Issues, Skills, and file downloads, with keyboard search focus and improved Escape behavior.
@@ -214,11 +175,11 @@ All notable changes to Starcat are summarized here for release notes.
 
 ### Fixes
 
+- Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.
 - Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.
 - Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.
 - Note edit timestamps: Update only when note content changes; reading, status changes, and adding a repository to the knowledge base no longer count as edits.
 - File link copying: Copy the complete GitHub file-page URL from the preview for opening or sharing.
-- Tag readability: Clearer repository tags and Issue labels in light and dark themes, including pale labels and selected rows.
 
 ## 1.9.6
 
