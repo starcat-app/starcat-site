@@ -150,7 +150,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Repository detail language: Statistics labels and dates consistently follow the app language, avoiding mixed-language presentation.
 - License validation: Accepts fractional-second timestamps from the licensing service, preventing valid licenses from failing validation because of date parsing.
 
-## 1.9.7-待发布
+## 1.9.7
 
 ### New
 

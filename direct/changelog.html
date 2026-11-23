@@ -128,7 +128,43 @@
     <div class="changelog-content">
 <h1>Starcat Changelog</h1>
 <p>All notable changes to Starcat are summarized here for release notes.</p>
-<h2>1.9.6 Beta 1</h2>
+<h2>1.9.7 Beta 1</h2>
+<h3>New</h3>
+<ul>
+<li>Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.</li>
+<li>Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.</li>
+<li>Skill evaluation: Use SkillEvaluator to check structure, quality, agent compatibility, and static risks, with optional AI quality reviews, duplicate analysis, batch evaluation, and report export.</li>
+<li>Contribution breakdown: Hover over a day in the contribution graph for commit, pull request, review, and issue counts.</li>
+<li>Decision service: With write access enabled, Pro users can request structured decisions from a configured Jev or local Laya engine through the CLI, MCP, or HTTP. The HTTP endpoint is off by default.</li>
+<li>Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+<li>Cross-device connections: CLI and MCP connections now use HTTP. Migrate old HTTPS addresses, update the app and CLI together, and connect over a trusted network.</li>
+<li>Linux.do lists: Load projects on demand for smoother browsing and filtering in large catalogs.</li>
+<li>Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.</li>
+<li>Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.</li>
+<li>File download preview: Automatically opens the root README for the app language, falling back to README.md; when no README is available, prompts you to select a file to preview or download.</li>
+<li>Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.</li>
+<li>Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.</li>
+<li>Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences; AI chats, notification details, and other edit and read entry points apply compact text sizes consistently, and the Skill management overview also offers text-size controls and a Back to Top button.</li>
+<li>Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.</li>
+<li>Diagnostic reports: Add a description, feature category, and occurrence time in a dedicated window, review available evidence, and export the report locally.</li>
+<li>Daily Radar scrolling: Smoother scrolling through cards, past reports, and articles, with images still loaded on demand.</li>
+<li>Repository workspace controls: Consistent search and header actions across Issues, Skills, and file downloads, with keyboard search focus and improved Escape behavior.</li>
+<li>Repository watch settings: Clearer subscription options and feedback, reauthorization guidance when permissions are missing, and refreshed counts after successful changes.</li>
+<li>Account popover: Improve popover positioning and window adaptation.</li>
+<li>GitHub groups: Refine the layout and interaction of the group editing form.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.</li>
+<li>Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.</li>
+<li>Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.</li>
+<li>Note edit timestamps: Update only when note content changes; reading, status changes, and adding a repository to the knowledge base no longer count as edits.</li>
+<li>File link copying: Copy the complete GitHub file-page URL from the preview for opening or sharing.</li>
+</ul>
+<h2>1.9.6</h2>
 <h3>New</h3>
 <ul>
 <li>Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.</li>
