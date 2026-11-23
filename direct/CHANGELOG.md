@@ -69,6 +69,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Menu bar status panel: Left-click the Starcat menu bar icon to check sync, background tasks, and diagnostics, or pause and stop supported tasks. Right-click for the shortcut menu.
 - Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
+- Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
 
 ### Improvements
 
@@ -76,7 +77,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
 - Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.
-- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences across the app.
+- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences across the app; AI chats, notification details, and other edit and read entry points apply compact text sizes consistently.
 - Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.
 - Repository watch settings: Clearer subscription options and feedback, reauthorization guidance when permissions are missing, and refreshed counts after successful changes.
 - Third-party dependencies: Upgrades database, image, Markdown, and analytics components with pinned versions for better stability and compatibility.
@@ -101,6 +102,8 @@ All notable changes to Starcat are summarized here for release notes.
 - List and detail transitions: Lists share alternating rows and hover feedback; details use loading skeletons and smooth transitions.
 - Explore performance: Cached catalogs restore at launch, loaded pages survive category switches, and details appear before remaining metadata loads.
 - External Star alerts: Clicking the alert to sync immediately scrolls All Repositories to the top.
+- Account popover: Improve popover positioning and window adaptation.
+- GitHub groups: Refine the layout and interaction of the group editing form.
 
 ### Fixes
 
@@ -156,6 +159,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Skill evaluation: Use SkillEvaluator to check structure, quality, agent compatibility, and static risks, with optional AI quality reviews, duplicate analysis, batch evaluation, and report export.
 - Contribution breakdown: Hover over a day in the contribution graph for commit, pull request, review, and issue counts.
 - Decision service: With write access enabled, Pro users can request structured decisions from a configured Jev or local Laya engine through the CLI, MCP, or HTTP. The HTTP endpoint is off by default.
+- Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
 
 ### Improvements
 
@@ -166,12 +170,14 @@ All notable changes to Starcat are summarized here for release notes.
 - File download preview: Automatically opens the root README for the app language, falling back to README.md; when no README is available, prompts you to select a file to preview or download.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
 - Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.
-- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences; the Skill management overview also offers text-size controls and a Back to Top button.
+- Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences; AI chats, notification details, and other edit and read entry points apply compact text sizes consistently, and the Skill management overview also offers text-size controls and a Back to Top button.
 - Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.
 - Diagnostic reports: Add a description, feature category, and occurrence time in a dedicated window, review available evidence, and export the report locally.
 - Daily Radar scrolling: Smoother scrolling through cards, past reports, and articles, with images still loaded on demand.
 - Repository workspace controls: Consistent search and header actions across Issues, Skills, and file downloads, with keyboard search focus and improved Escape behavior.
 - Repository watch settings: Clearer subscription options and feedback, reauthorization guidance when permissions are missing, and refreshed counts after successful changes.
+- Account popover: Improve popover positioning and window adaptation.
+- GitHub groups: Refine the layout and interaction of the group editing form.
 
 ### Fixes
 
