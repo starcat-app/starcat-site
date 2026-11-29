@@ -29,7 +29,7 @@ Release notes for the Mac App Store edition of Starcat.
 - Weekly AI Highlights: Browse the latest six weekly reports and fact-check specials, with summary playback, on-demand article images, source and repository details, and offline reading.
 - Follow Graph: Explore followers and following in a full-window graph, with profile cards, follow actions, and highlighted paths; expansion has no count limits, and rate limits show a local reset time.
 - Summary replay: Successful issue summaries are saved locally, so reopening the same issue after relaunch replays the summary and shows when it was generated.
-- Explore & Weekly source filters: Filter Explore categories and Weekly by source. Existing preferences carry over and are remembered across restarts.
+- Explore & Weekly source filters: Select several sources for Explore categories and Weekly, with existing preferences carried over and remembered across restarts.
 - Issues workspace: A list-detail workspace with search, filtering, and pagination; create issues with templates, AI drafting, and per-repository drafts, with details sharing comments, AI summaries, and translation.
 - Smart Find: Describe what you need in natural language to find GitHub repositories you have not starred, with match reasons and evidence, progressive results, and follow-up searches.
 
@@ -63,6 +63,12 @@ Release notes for the Mac App Store edition of Starcat.
 - Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
+- Gist management: Browse Gists for the current account in a main-window workspace, edit multiple files, preview source, and refresh, draft, or delete with clear feedback.
+- X project discovery: Browse a controlled X project directory with cached pages and source filters, where details preserve the complete original-post evidence.
+- X personal collection: Connect a personal X account to read public posts, verify linked GitHub repository sources, and exclude reposts and replies.
+- Annual report: Generate a chaptered annual report in Insights, review AI interpretation, and export or share a public cover.
+- Star history graph: Review starring history as an interactive graph, inspect recently added projects, and open a repository detail drawer from a node.
+- Agent tools: CLI and MCP add X projects, Gists, and annual-report generation, reading, interpretation, and export. Write access still follows app settings.
 
 ### Improvements
 
@@ -78,6 +84,7 @@ Release notes for the Mac App Store edition of Starcat.
 - Sidebar daily Star count: Shows a green `+N` badge next to the Starred label when repositories were starred today, counting only ones still starred and updating after in-app actions or synchronization.
 - Similar-repository recommendations: Detail-page suggestions now use Starcat's own recommendation model on both distribution channels, without third-party recommendation services.
 - Recommendation model updates: New candidates are evaluated weekly and published after quality and availability checks; the current model stays in use when checks fail.
+- Recommendation details: Adjusts reason text sizing and makes the interest-feedback entry easier to reach.
 - Knowledge Base model selection: Groups available chat models by provider in the workspace menu.
 - Provider connection checks: Configurations are checked in the background when opening model settings; failures preserve your settings, and manual tests run immediately.
 - GitHub attachment caching: Saves loaded README images and GIFs locally for faster repeat viewing, with storage included in image-cache statistics and cleanup.
@@ -95,9 +102,18 @@ Release notes for the Mac App Store edition of Starcat.
 - External Star alerts: Clicking the alert to sync immediately scrolls All Repositories to the top.
 - Account popover: Improve popover positioning and window adaptation.
 - GitHub groups: Refine the layout and interaction of the group editing form.
+- Repository access protection: Preserve notes, tags, conversations, and generated results when a repository becomes unavailable or is replaced by a same-named repository, with manual recheck available.
+- Smart collection editor: Keep common filters always visible and add language, tag, and other conditions on demand for a clearer editing path.
+- Escape handling: Close the topmost popup first, making cancellation consistent across organization, evaluation, settings, auth, and detail panels.
 
 ### Fixes
 
+- Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
+- Explore detail switching: Hand off the hero in place, wait for the current README to become ready, and prevent stale content from remaining visible.
+- Main list motion: Restores repository card entrance animations after switching categories.
+- Settings expansion: Scrolls newly expanded collapsed or advanced sections into view while respecting Reduce Motion.
+- Browser companion data: Isolates companion data by repository ID so same-named repositories no longer overwrite each other.
+- Share page safety: Verifies that the linked repository is still public in real time, isolates legacy snapshots by repository ID, and stops exposing content after it becomes private.
 - Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.
 - Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.
 - Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.
