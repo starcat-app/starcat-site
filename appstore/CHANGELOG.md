@@ -98,6 +98,7 @@ Release notes for the Mac App Store edition of Starcat.
 
 ### Fixes
 
+- Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
 - Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.
 - Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.
 - Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.

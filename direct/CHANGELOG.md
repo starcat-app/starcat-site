@@ -107,6 +107,7 @@ All notable changes to Starcat are summarized here for release notes.
 
 ### Fixes
 
+- Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
 - Repository list pagination: Starred, Explore, and Activity lists load pages on demand without duplicate requests or appending several pages at once.
 - Local repository chat: A larger context window, removal of duplicate README content, and automatic trimming of long repository material and chat history make input length errors less likely.
 - Repository watcher counts: Details across categories fetch and cache missing subscriber counts instead of showing unknown values as zero.
@@ -149,6 +150,12 @@ All notable changes to Starcat are summarized here for release notes.
 - Undo Star history: Initial loading shows skeleton placeholders, refresh or sort failures preserve the existing list, and background refreshes no longer replay entrance animations.
 - Repository detail language: Statistics labels and dates consistently follow the app language, avoiding mixed-language presentation.
 - License validation: Accepts fractional-second timestamps from the licensing service, preventing valid licenses from failing validation because of date parsing.
+
+## 1.9.8-待发布
+
+### Fixes
+
+- Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
 
 ## 1.9.7
 
