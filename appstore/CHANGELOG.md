@@ -64,10 +64,19 @@ Release notes for the Mac App Store edition of Starcat.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
 - Gist management: Browse Gists for the current account in a main-window workspace, edit multiple files, preview source, and refresh, draft, or delete with clear feedback.
+
+  ![20261129195707_dAfD38Cl](https://cdn.dong4j.site/source/image/20261129195707_dAfD38Cl.webp)
+
 - X project discovery: Browse a controlled X project directory with cached pages and source filters, where details preserve the complete original-post evidence.
+
+  ![20261129195809_LVpFmCtV](https://cdn.dong4j.site/source/image/20261129195809_LVpFmCtV.webp)
+
 - X personal collection: Connect a personal X account to read public posts, verify linked GitHub repository sources, and exclude reposts and replies.
 - Annual report: Generate a chaptered annual report in Insights, review AI interpretation, and export or share a public cover.
 - Star history graph: Review starring history as an interactive graph, inspect recently added projects, and open a repository detail drawer from a node.
+
+  ![20261129200432_6CVfoWQ9](https://cdn.dong4j.site/source/image/20261129200432_6CVfoWQ9.webp)
+
 - Agent tools: CLI and MCP add X projects, Gists, and annual-report generation, reading, interpretation, and export. Write access still follows app settings.
 
 ### Improvements

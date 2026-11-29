@@ -62,6 +62,9 @@ All notable changes to Starcat are summarized here for release notes.
 
 - File previews: Read Markdown, switch to source, expand the reader, or translate. Same-repository links open in a new window by default, with existing preferences preserved. The download window prefers a root README in the app language and lets you copy full GitHub file links.
 - Skill management workspace (Beta): Manage local Skills in a dedicated three-column window with directory scanning, change monitoring, local and GitHub imports, and read-only previews of content and files.
+
+  ![20261129200513_W91C2FE6](https://cdn.dong4j.site/source/image/20261129200513_W91C2FE6.webp)
+
 - Skill updates and maintenance: Batch-check updates and review differences, with retries, version rollback, and safe uninstall.
 - Skill evaluation: Use SkillEvaluator to check structure, quality, agent compatibility, and static risks, with optional AI quality reviews, duplicate analysis, batch evaluation, and report export.
 - README image viewer: Click content images to browse them in a full-window viewer with zoom and fit controls; your reading position is restored when closed.
@@ -71,10 +74,19 @@ All notable changes to Starcat are summarized here for release notes.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
 - Gist management: Browse Gists for the current account in a main-window workspace, edit multiple files, preview source, and refresh, draft, or delete with clear feedback.
+
+  ![20261129195707_dAfD38Cl](https://cdn.dong4j.site/source/image/20261129195707_dAfD38Cl.webp)
+
 - X project discovery: Browse a controlled X project directory with cached pages and source filters, where details preserve the complete original-post evidence.
+
+  ![20261129195809_LVpFmCtV](https://cdn.dong4j.site/source/image/20261129195809_LVpFmCtV.webp)
+
 - X personal collection: Connect a personal X account to read public posts, verify linked GitHub repository sources, and exclude reposts and replies.
 - Annual report: Generate a chaptered annual report in Insights, review AI interpretation, and export or share a public cover.
 - Star history graph: Review starring history as an interactive graph, inspect recently added projects, and open a repository detail drawer from a node.
+
+  ![20261129200432_6CVfoWQ9](https://cdn.dong4j.site/source/image/20261129200432_6CVfoWQ9.webp)
+
 - Agent tools: CLI and MCP add X projects, Gists, and annual-report generation, reading, interpretation, and export. Write access still follows app settings.
 
 ### Improvements
@@ -174,12 +186,23 @@ All notable changes to Starcat are summarized here for release notes.
 ### New
 
 - Gist management: Browse Gists for the current account in a main-window workspace, edit multiple files, preview source, and refresh, draft, or delete with clear feedback.
+
+  ![20261129195707_dAfD38Cl](https://cdn.dong4j.site/source/image/20261129195707_dAfD38Cl.webp)
+
 - X project discovery: Browse a controlled X project directory with cached pages and source filters, where details preserve the complete original-post evidence.
+
+  ![20261129195809_LVpFmCtV](https://cdn.dong4j.site/source/image/20261129195809_LVpFmCtV.webp)
+
 - X personal collection: Connect a personal X account to read public posts, verify linked GitHub repository sources, and exclude reposts and replies.
 - Annual report: Generate a chaptered annual report in Insights, review AI interpretation, and export or share a public cover.
 - Star history graph: Review starring history as an interactive graph, inspect recently added projects, and open a repository detail drawer from a node.
+
+  ![20261129200432_6CVfoWQ9](https://cdn.dong4j.site/source/image/20261129200432_6CVfoWQ9.webp)
+
 - Agent tools: CLI and MCP add X projects, Gists, and annual-report generation, reading, interpretation, and export. Write access still follows app settings.
 - Skill management workspace: Manage local Skills in a dedicated three-column window with directory scanning, change monitoring, local and GitHub imports, and read-only previews.
+
+  ![20261129200513_W91C2FE6](https://cdn.dong4j.site/source/image/20261129200513_W91C2FE6.webp)
 - Skill updates and maintenance: Batch-check updates, review differences, retry failures, roll back versions, and safely uninstall; previews list only affected linked installations.
 
 ### Improvements
