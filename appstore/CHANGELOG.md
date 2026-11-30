@@ -63,7 +63,7 @@ Release notes for the Mac App Store edition of Starcat.
 - Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
-- Gist management: Browse Gists for the current account in a main-window workspace, edit multiple files, preview source, and refresh, draft, or delete with clear feedback.
+- Gist management: Browse, edit, and delete multi-file Gists in the main window, with source previews and drafts; details use file-language colors and keep the header stable when switching.
 
   ![20261129195707_dAfD38Cl](https://cdn.dong4j.site/source/image/20261129195707_dAfD38Cl.webp)
 
