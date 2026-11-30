@@ -118,6 +118,7 @@ Release notes for the Mac App Store edition of Starcat.
 ### Fixes
 
 - Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
+- Middle-column stability: Reduces card and scrollbar jumps when loading more repositories, preserves the loaded range and scroll position on refresh, discards stale pages after filter changes, and allows retrying failed pages.
 - Explore detail switching: Hand off the hero in place, wait for the current README to become ready, and prevent stale content from remaining visible.
 - Main list motion: Restores repository card entrance animations after switching categories.
 - Settings expansion: Scrolls newly expanded collapsed or advanced sections into view while respecting Reduce Motion.

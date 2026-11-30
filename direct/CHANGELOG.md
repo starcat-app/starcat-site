@@ -132,7 +132,7 @@ All notable changes to Starcat are summarized here for release notes.
 ### Fixes
 
 - Keychain cleanup: Automatically removes legacy TLS certificates and private keys left by older MCP remote connections, preventing certificate buildup from affecting system performance.
-- Middle-column stability: Pagination and refreshes preserve the loaded range and scroll position, drop stale pages after filter changes, and retry the original page after failure.
+- Middle-column stability: Reduces card and scrollbar jumps when loading more repositories, preserves the loaded range and scroll position on refresh, discards stale pages after filter changes, and allows retrying failed pages.
 - Explore detail switching: Hand off the hero in place, wait for the current README to become ready, and prevent stale content from remaining visible.
 - Main list motion: Restores repository card entrance animations after switching categories.
 - Settings expansion: Scrolls newly expanded collapsed or advanced sections into view while respecting Reduce Motion.
@@ -180,6 +180,12 @@ All notable changes to Starcat are summarized here for release notes.
 - Undo Star history: Initial loading shows skeleton placeholders, refresh or sort failures preserve the existing list, and background refreshes no longer replay entrance animations.
 - Repository detail language: Statistics labels and dates consistently follow the app language, avoiding mixed-language presentation.
 - License validation: Accepts fractional-second timestamps from the licensing service, preventing valid licenses from failing validation because of date parsing.
+
+## 1.9.9-待发布
+
+### Fixes
+
+- Repository list pagination: Reduces card and scrollbar jumps when loading more repositories, keeping the current view stable.
 
 ## 1.9.8-待发布
 
