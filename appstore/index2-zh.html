@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <!--
+      Starcat App Store 中文落地页。
+
+      与英文落地页共用样式和交互；资源路径相对 /starcat/，无需额外的构建步骤。
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Starcat for GitHub 是原生 macOS 应用，可整理、搜索 GitHub 星标，并将仓库加入本地优先的 AI 知识库。">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f5f5f7">
+    <link rel="canonical" href="https://dong4j.app/starcat/index2-zh">
+    <link rel="alternate" hreflang="en" href="https://dong4j.app/starcat/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://dong4j.app/starcat/index2-zh">
+    <link rel="alternate" hreflang="x-default" href="https://dong4j.app/starcat/">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="Starcat for GitHub — 让 GitHub 星标用得起来">
+    <meta property="og:description" content="在原生 macOS 应用中整理、查找和理解收藏的 GitHub 仓库。">
+    <meta property="og:url" content="https://dong4j.app/starcat/index2-zh">
+    <meta property="og:image" content="https://dong4j.app/starcat/sc-banner.webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://dong4j.app/starcat/sc-banner.webp">
+    <title>Starcat for GitHub — 让 GitHub 星标用得起来</title>
+    <link rel="icon" type="image/png" href="./starcat-logo.png">
+    <link rel="preload" as="image" href="./index2-assets/library.webp">
+    <!-- Start the first poster early without competing with the hero's LCP image. -->
+    <link rel="preload" as="image" href="./index2-assets/video-organize.webp" type="image/webp" fetchpriority="low">
+
+    <!-- Lucide is already used by the current App Store landing page. Icons are
+         decorative only; the page remains understandable if the CDN is unavailable. -->
+    <script defer src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="./index2.css">
+</head>
+<body>
+    <header class="site-header" id="site-header">
+        <nav class="nav shell" aria-label="主导航">
+            <a class="brand" href="#top" aria-label="Starcat 首页">
+                <img src="./starcat-logo.png" alt="" width="42" height="42">
+                <span>Starcat</span>
+            </a>
+            <div class="nav-links">
+                <a class="nav-link" href="#why">为什么用 Starcat</a>
+                <a class="nav-link" href="#watch">演示</a>
+                <a class="nav-link" href="#inside">功能</a>
+                <a class="nav-link" href="https://starcat.mintlify.app/zh-Hans/getting-started/quickstart" target="_blank" rel="noopener noreferrer">用户手册</a>
+                <a class="nav-link" href="./support.html">支持</a>
+            </div>
+            <a class="nav-language" href="./index2.html" hreflang="en" lang="en" aria-label="View the English page">EN</a>
+            <a
+                class="nav-store"
+                href="https://apps.apple.com/cn/app/starcat-for-github/id6788809803?mt=12"
+                target="_blank"
+                rel="noopener noreferrer"
+            >Mac App Store</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-grid shell">
+                <div class="hero-content">
+                    <p class="eyebrow">整理你的 GitHub 星标</p>
+                    <h1>
+                        <span class="hero-title-line">让 GitHub 星标</span>
+                        <span class="accent hero-title-line">用得起来。</span>
+                    </h1>
+                    <p class="hero-copy">
+                        把收藏的 GitHub 仓库整理成可搜索的知识库。用标签和笔记管理收藏，用 AI 读懂仓库，需要时再把它找回来。
+                    </p>
+                    <div class="hero-actions">
+                        <div class="hero-badges">
+                            <a
+                                class="app-store-badge"
+                                href="https://apps.apple.com/cn/app/starcat-for-github/id6788809803?mt=12"
+                                data-appstore-deeplink="macappstore://itunes.apple.com/app/id6788809803?mt=12"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="在 Mac App Store 下载 Starcat for GitHub"
+                            >
+                                <img
+                                    src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83"
+                                    alt="从 Mac App Store 下载"
+                                    width="204"
+                                    height="54"
+                                >
+                            </a>
+                            <a
+                                class="product-hunt-badge"
+                                href="https://www.producthunt.com/products/starcat-2?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-starcat-for-github"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                title="Product Hunt 精选"
+                            >
+                                <img
+                                    src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1237127&amp;theme=light&amp;t=1788352412007"
+                                    alt="Product Hunt 上的 Starcat for GitHub：在原生 macOS 上向星标知识库提问"
+                                    width="250"
+                                    height="54"
+                                >
+                            </a>
+                        </div>
+                        <div class="hero-note">
+                            <strong>免费下载</strong>
+                            通过 Apple App 内购买获取 Pro
+                        </div>
+                    </div>
+                    <ul class="hero-facts" aria-label="产品信息">
+                        <li>macOS 15+</li>
+                        <li>本地优先</li>
+                        <li>BYOK AI</li>
+                        <li>原生 SwiftUI</li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual" aria-label="Starcat 应用：收藏库、智能集合与全局搜索">
+                    <div class="hero-halo" aria-hidden="true"></div>
+                    <figure class="window-card window-card--left">
+                        <img src="./index2-assets/smart-collections.webp" alt="Starcat 智能集合" width="2880" height="1630">
+                    </figure>
+                    <figure class="window-card window-card--center">
+                        <!-- V199-03: use a verified App Store main-window capture here and update the preload together. -->
+                        <img src="./index2-assets/library.webp" alt="Starcat 收藏库主窗口" width="2880" height="1630">
+                    </figure>
+                    <figure class="window-card window-card--right">
+                        <img src="./index2-assets/global-search.webp" alt="Starcat 全局搜索" width="2880" height="1630">
+                    </figure>
+                    <div class="visual-caption">GitHub 收藏库、智能集合与搜索</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="value-section" id="why">
+            <div class="shell">
+                <header class="value-header" data-reveal>
+                    <p class="eyebrow">为什么用 Starcat</p>
+                    <h2 class="section-heading">在 Mac 上整理、找回和读懂仓库</h2>
+                </header>
+
+                <div class="value-grid">
+                    <article class="value-card" data-reveal>
+                        <div class="value-topline">
+                            <span class="value-icon" aria-hidden="true"><i data-lucide="lock-keyhole"></i></span>
+                            <span class="value-kicker">隐私</span>
+                        </div>
+                        <h3>收藏库留在你的 Mac 上</h3>
+                        <p>
+                            标签、笔记、状态和仓库缓存保存在本地 SQLite 中。GitHub Token 和 AI 密钥由 macOS 钥匙串保护。
+                        </p>
+                        <span class="value-proof">本地优先设计</span>
+                    </article>
+
+                    <article class="value-card" data-reveal>
+                        <div class="value-topline">
+                            <span class="value-icon" aria-hidden="true"><i data-lucide="search"></i></span>
+                            <span class="value-kicker">找回仓库</span>
+                        </div>
+                        <h3>找回差点忘掉的仓库</h3>
+                        <p>
+                            搜索名称、描述、Topics、标签和私有笔记。不必打开一排 GitHub 标签页，就能组合使用筛选和智能集合。
+                        </p>
+                        <span class="value-proof">FTS5 本地搜索</span>
+                    </article>
+
+                    <article class="value-card" data-reveal>
+                        <div class="value-topline">
+                            <span class="value-icon" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                            <span class="value-kicker">理解仓库</span>
+                        </div>
+                        <h3>先问清楚，再深入阅读</h3>
+                        <p>
+                            使用你已配置的 AI 服务生成结构化摘要、翻译 README，或针对当前仓库提问。
+                        </p>
+                        <span class="value-proof">自选模型，自备密钥</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- The shipped RAG capability and the accepted, not-yet-published navigation are separate. -->
+        <section class="value-section store-workflows" id="workspace" aria-labelledby="store-workflows-title">
+            <div class="shell">
+                <header class="value-header" data-reveal>
+                    <p class="eyebrow">Mac App Store</p>
+                    <h2 class="section-heading" id="store-workflows-title">向知识库提问，循着引用看原文</h2>
+                    <p class="section-copy">Mac App Store 版支持知识库问答，需要 Pro 权益和已配置的 AI 模型。主窗口新入口和分类历史设置计划随 App Store 2.0.0 提供，当前商店下载版本尚不包含这两项更新。</p>
+                </header>
+                <div class="value-grid">
+                    <article class="value-card" id="knowledge-qa" data-reveal>
+                        <div class="value-topline">
+                            <span class="value-icon" aria-hidden="true"><i data-lucide="book-open"></i></span>
+                            <span class="value-kicker">知识库问答</span>
+                        </div>
+                        <h3>向已入库的仓库提问</h3>
+                        <p>把仓库加入知识库后，可从工具栏或用 <kbd>⇧⌘K</kbd> 打开知识库问答。针对已索引的资料提问，再点击引用查看原文片段。</p>
+                        <p>在 2.0.0 中，从主窗口底部打开知识库问答。收起后回到原来的仓库和滚动位置，草稿仍会保留。</p>
+                        <a class="store-guide-link" href="https://starcat.mintlify.app/zh-Hans/knowledge-base/rag-workspace">知识库问答手册</a>
+                        <!-- Capture: App Store 2.0.0 layout, with Knowledge Q&A and a real citation in the main window. -->
+                    </article>
+                    <article class="value-card" id="category-history" data-reveal>
+                        <div class="value-topline">
+                            <span class="value-icon" aria-hidden="true"><i data-lucide="calendar-clock"></i></span>
+                            <span class="value-kicker">分类历史范围</span>
+                        </div>
+                        <h3>为分类选择浏览的时间范围</h3>
+                        <p>在 2.0.0 中，前往「设置 → 通用 → 分类历史范围」，选择「不限」「最近一年」或「本年度」，再选要应用的分类，例如周刊或星标下的全部仓库。</p>
+                        <p>这个设置只影响本机所选分类的列表、计数和分类内搜索。取消勾选或改回「不限」即可查看旧记录，全局搜索不受影响。</p>
+                        <a class="store-guide-link" href="https://starcat.mintlify.app/zh-Hans/settings/general">通用设置手册</a>
+                        <!-- Capture: App Store General settings showing the category history options. -->
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- A single shared player keeps inactive CDN videos from downloading in parallel. -->
+        <section class="video-section" id="watch" aria-labelledby="video-section-title">
+            <div class="shell">
+                <header class="video-header" data-reveal>
+                    <p class="eyebrow">产品演示</p>
+                    <h2 class="section-heading" id="video-section-title">看看如何整理、理解和发现仓库</h2>
+                    <p class="section-copy">
+                        三段短片分别演示仓库整理、AI 对话和探索，录制界面为较早版本。
+                    </p>
+                </header>
+
+                <div class="video-shell" data-video-showcase data-reveal>
+                    <div class="video-tablist" role="tablist" aria-label="Starcat 产品演示视频">
+                        <button class="video-tab is-active" id="video-tab-organize" type="button" role="tab" aria-selected="true" aria-controls="video-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat1.mp4" data-video-poster="./index2-assets/video-organize.webp" data-video-title="一眼完成整理" data-video-duration="00:30">
+                            <span class="video-tab-number">01</span>
+                            <span>
+                                <span class="video-tab-title">一眼完成整理</span>
+                                <span class="video-tab-desc">浏览和筛选大量星标，不用离开仓库上下文。</span>
+                            </span>
+                        </button>
+                        <button class="video-tab" id="video-tab-understand" type="button" role="tab" aria-selected="false" aria-controls="video-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat2.mp4" data-video-poster="./index2-assets/video-understand.webp" data-video-title="就当前仓库提问" data-video-duration="00:28">
+                            <span class="video-tab-number">02</span>
+                            <span>
+                                <span class="video-tab-title">就当前仓库提问</span>
+                                <span class="video-tab-desc">在仓库 AI 对话中，结合当前仓库的内容提问。</span>
+                            </span>
+                        </button>
+                        <button class="video-tab" id="video-tab-explore" type="button" role="tab" aria-selected="false" aria-controls="video-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat3.mp4" data-video-poster="./index2-assets/video-explore.webp" data-video-title="探索星标以外的项目" data-video-duration="00:29">
+                            <span class="video-tab-number">03</span>
+                            <span>
+                                <span class="video-tab-title">探索星标以外的项目</span>
+                                <span class="video-tab-desc">在应用内浏览趋势榜和发现栏目。</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="video-stage" id="video-player-panel" role="tabpanel" aria-labelledby="video-tab-organize">
+                        <div class="video-frame">
+                            <video class="product-video" controls playsinline preload="none" poster="./index2-assets/video-organize.webp" aria-label="一眼完成整理">
+                                <source src="https://cdn.dong4j.site/source/image/Starcat1.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="video-now-playing" aria-live="polite">
+                            <div>
+                                <span class="video-now-playing-label">已选视频</span>
+                                <strong class="video-now-playing-title" data-video-current-title>一眼完成整理</strong>
+                            </div>
+                            <span class="video-duration" data-video-current-duration>00:30</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="showcase" id="inside" aria-labelledby="showcase-title">
+            <div class="showcase-sticky" id="showcase-sticky" tabindex="0">
+                <div class="showcase-layout">
+                    <header class="showcase-header" data-reveal>
+                        <div>
+                            <p class="eyebrow">功能一览</p>
+                            <h2 class="showcase-section-title" id="showcase-title">看看 Starcat 能帮你做什么</h2>
+                        </div>
+                        <div>
+                            <div class="showcase-progress-copy" aria-live="polite">
+                                <span>功能导览</span>
+                                <strong id="showcase-status">01 / 04</strong>
+                            </div>
+                            <div class="showcase-controls" aria-label="截图切换控件">
+                                <button class="showcase-arrow" type="button" data-showcase-previous aria-label="上一张截图">
+                                    <i data-lucide="arrow-left" aria-hidden="true"></i>
+                                </button>
+                                <button class="showcase-arrow" type="button" data-showcase-next aria-label="下一张截图">
+                                    <i data-lucide="arrow-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </header>
+
+                    <div class="showcase-stage" id="showcase-stage" aria-label="Starcat 功能导览">
+                        <article class="showcase-slide is-active" data-shot-layout="stack-3" aria-hidden="false">
+                            <div class="showcase-media">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: max(-460px, -32vw); --shot-y: 2%; --shot-z: 3;" src="./index2-assets/library.webp" alt="Starcat 收藏库的仓库列表及详情" width="2880" height="1630" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: 0; --shot-y: -6%; --shot-rotate: 2deg; --shot-z: 2;" src="./index2-assets/smart-collections.webp" alt="Starcat 智能集合用于整理大量 GitHub 收藏" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: min(460px, 32vw); --shot-y: 22%; --shot-rotate: 1deg; --shot-z: 4;" src="./index2-assets/global-search.webp" alt="Starcat 全局搜索，可按仓库及元数据查找" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                            </div>
+                            <div class="showcase-caption">
+                                <div>
+                                    <h3>浏览完整的 GitHub 收藏库</h3>
+                                    <p>在同一个原生界面里浏览全部收藏、建立可重复使用的集合，或搜索任意仓库。</p>
+                                </div>
+                                <span class="showcase-index">01 / 04</span>
+                            </div>
+                        </article>
+
+                        <article class="showcase-slide" data-shot-layout="stack-3" aria-hidden="true">
+                            <div class="showcase-media">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: max(-460px, -32vw); --shot-y: 3%; --shot-z: 3;" src="./index2-assets/personal-notes.webp" alt="Starcat 仓库私有笔记" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: 0; --shot-y: -10%; --shot-rotate: 2deg; --shot-z: 2;" src="./index2-assets/status-panel.webp" alt="Starcat 仓库状态管理面板" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: min(460px, 32vw); --shot-y: 21%; --shot-rotate: -2deg; --shot-z: 4;" src="./index2-assets/release.webp" alt="Starcat 仓库版本时间线" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                            </div>
+                            <div class="showcase-caption">
+                                <div>
+                                    <h3>记住每个星标为什么值得留</h3>
+                                    <p>用私有笔记、状态和版本记录保留每个收藏仓库的上下文。</p>
+                                </div>
+                                <span class="showcase-index">02 / 04</span>
+                            </div>
+                        </article>
+
+                        <article class="showcase-slide" data-shot-layout="pair" aria-hidden="true">
+                            <div class="showcase-media">
+                                <img class="showcase-shot" style="--shot-width: min(44vw, 680px); --shot-x: max(-340px, -22.3vw); --shot-y: 0%; --shot-rotate: -1deg; --shot-z: 2;" src="./index2-assets/explore.webp" alt="Starcat 探索视图，展示可发现的仓库" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(42vw, 650px); --shot-x: min(350px, 22.3vw); --shot-y: 6%; --shot-rotate: 1deg; --shot-z: 3;" src="./index2-assets/share-card.webp" alt="Starcat 仓库分享卡片的编辑与预览" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                            </div>
+                            <div class="showcase-caption">
+                                <div>
+                                    <h3>发现、评估与分享</h3>
+                                    <p>浏览值得关注的项目，了解它的背景，再把有用的发现做成分享卡片。</p>
+                                </div>
+                                <span class="showcase-index">03 / 04</span>
+                            </div>
+                        </article>
+
+                        <article class="showcase-slide" data-shot-layout="stack-3" aria-hidden="true">
+                            <div class="showcase-media">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: max(-460px, -32vw); --shot-y: -4%; --shot-rotate: -1deg; --shot-z: 2;" src="./index2-assets/ai-summary.webp" alt="Starcat 生成的仓库 AI 摘要" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: 0; --shot-y: -2%; --shot-rotate: 1deg; --shot-z: 3;" src="./index2-assets/ai-chat.webp" alt="Starcat 结合当前仓库内容的 AI 对话" width="2880" height="1630" loading="lazy" decoding="async" draggable="false">
+                                <img class="showcase-shot" style="--shot-width: min(30vw, 440px); --shot-x: min(460px, 32vw); --shot-y: 22%; --shot-rotate: -1deg; --shot-z: 4;" src="./index2-assets/ai-usage.webp" alt="Starcat 本地 AI 用量统计面板" width="2880" height="1800" loading="lazy" decoding="async" draggable="false">
+                            </div>
+                            <div class="showcase-caption">
+                                <div>
+                                    <h3>由你选择 AI 模型</h3>
+                                    <p>先读仓库摘要，再结合仓库内容继续问答，并查看模型用量和成本。</p>
+                                </div>
+                                <span class="showcase-index">04 / 04</span>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="showcase-dots">
+                        <div class="showcase-dot-list" aria-label="选择截图">
+                            <button class="showcase-dot" type="button" aria-label="查看收藏、集合与搜索" aria-current="true" data-showcase-index="0"></button>
+                            <button class="showcase-dot" type="button" aria-label="查看笔记、状态与版本管理" aria-current="false" data-showcase-index="1"></button>
+                            <button class="showcase-dot" type="button" aria-label="查看探索与分享" aria-current="false" data-showcase-index="2"></button>
+                            <button class="showcase-dot" type="button" aria-label="查看 AI 摘要、对话和用量" aria-current="false" data-showcase-index="3"></button>
+                        </div>
+                        <span class="showcase-scroll-hint">
+                            <i data-lucide="mouse" aria-hidden="true"></i>
+                            继续滚动
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="history-section" id="star-history" aria-labelledby="history-title">
+            <div class="shell">
+                <header class="history-header" data-reveal>
+                    <p class="eyebrow">Starcat Star 历史卡片</p>
+                    <h2 class="section-heading" id="history-title">把仓库的 Star 增长<br>放进 README。</h2>
+                    <p class="section-copy">给公开仓库加一张随 Star 数量更新的历史卡片。几行 HTML 即可嵌入，不用 API Key 或 JavaScript。</p>
+                </header>
+                <div class="history-layout" data-reveal>
+                    <figure class="history-preview">
+                        <div class="history-preview-bar">
+                            <strong id="history-preview-repo">starcat-app/Starcat</strong>
+                            <span>浅色 / 深色</span>
+                        </div>
+                        <div class="history-compare" id="history-compare">
+                            <img id="history-dark" src="https://history.starcat.ink/embed/v1/repos/starcat-app/Starcat/star-history.svg?theme=dark&amp;locale=zh" alt="Starcat 仓库的 Star 历史卡片" width="1200" height="1060" loading="lazy" decoding="async" draggable="false">
+                            <img class="history-light" id="history-light" src="https://history.starcat.ink/embed/v1/repos/starcat-app/Starcat/star-history.svg?theme=light&amp;locale=zh" alt="" aria-hidden="true" width="1200" height="1060" loading="lazy" decoding="async" draggable="false">
+                            <div class="history-divider" aria-hidden="true"><span><i data-lucide="move-horizontal"></i></span></div>
+                            <input class="history-range" id="history-range" type="range" min="0" max="100" value="50" aria-label="对比卡片的浅色和深色主题" aria-valuetext="浅色 50%，深色 50%" aria-describedby="history-compare-hint">
+                        </div>
+                        <figcaption id="history-compare-hint">拖动分隔线查看两种主题。控件获得焦点时也可以用方向键调整。</figcaption>
+                    </figure>
+                    <div class="history-embed">
+                        <h3>生成自己的卡片</h3>
+                        <p class="history-intro">把卡片嵌入 README。<br>卡片会随系统切换浅色和深色主题。</p>
+                        <form class="history-form" id="history-form">
+                            <label for="history-repo">GitHub 仓库</label>
+                            <input id="history-repo" name="repository" value="starcat-app/Starcat" placeholder="owner/repository" required maxlength="140" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="history-status">
+                            <div class="history-form-row">
+                                <fieldset class="history-language" id="history-locale">
+                                    <legend>卡片语言</legend>
+                                    <div class="history-segmented">
+                                        <label><input type="radio" name="locale" value="en"><span>English</span></label>
+                                        <label><input type="radio" name="locale" value="zh" checked><span>中文</span></label>
+                                    </div>
+                                </fieldset>
+                                <button class="history-button" id="history-update" type="submit" disabled><i data-lucide="refresh-cw" aria-hidden="true"></i><span id="history-update-label">预览</span></button>
+                            </div>
+                        </form>
+                        <p class="history-status" id="history-status" role="status">支持公开仓库，无需 API Key。</p>
+                        <div class="history-actions">
+                            <details class="history-code-details" id="history-code-details">
+                                <summary>查看 HTML 代码<i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+                                <textarea class="history-code" id="history-code" aria-label="README 的 HTML 嵌入代码" readonly spellcheck="false" wrap="off" aria-describedby="history-code-hint"></textarea>
+                            </details>
+                            <button class="history-button history-copy-button" id="history-copy" type="button" disabled><i data-lucide="copy" aria-hidden="true"></i><span id="history-copy-label">复制 HTML</span></button>
+                            <p class="history-note" id="history-code-hint">直接粘贴到 README。 <a href="https://github.com/starcat-app/starcat-history-api#embed-star-history-in-a-public-readme" target="_blank" rel="noopener noreferrer">嵌入指南 ↗</a></p>
+                        </div>
+                        <noscript><p class="history-note">启用 JavaScript 可定制并复制嵌入代码，也可使用嵌入指南里的 HTML 示例。</p></noscript>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="outcomes">
+            <div class="shell">
+                <header class="outcome-header" data-reveal>
+                    <p class="eyebrow">整理收藏</p>
+                    <h2 class="section-heading">收藏以后，还能找得回来</h2>
+                </header>
+
+                <div class="outcome-grid">
+                    <article class="outcome-card" data-reveal>
+                        <div class="outcome-mark" aria-hidden="true">01</div>
+                        <h3>记下收藏理由</h3>
+                        <p>用私有笔记、状态、标签和 AI 摘要记下当初为什么收藏。</p>
+                    </article>
+                    <article class="outcome-card" data-reveal>
+                        <div class="outcome-mark" aria-hidden="true">02</div>
+                        <h3>只关注在意的版本更新</h3>
+                        <p>订阅你关心的仓库，在一条时间线上查看新版本，不用翻找分散的通知。</p>
+                    </article>
+                    <article class="outcome-card" data-reveal>
+                        <div class="outcome-mark" aria-hidden="true">03</div>
+                        <h3>引入依赖前先看看</h3>
+                        <p>引入依赖前，通过仓库健康评分和 OpenSSF 信号了解维护和安全状况。</p>
+                    </article>
+                    <article class="outcome-card" data-reveal>
+                        <div class="outcome-mark" aria-hidden="true">04</div>
+                        <h3>使用你信任的模型</h3>
+                        <p>可使用 Gemini、DeepSeek、OpenAI 兼容服务或 Ollama；使用哪个服务、用多少，都由你决定。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="native">
+            <div class="native-card shell" data-reveal>
+                <div class="native-intro">
+                    <div class="native-brand">
+                        <img class="native-icon" src="./starcat-logo.png" alt="Starcat 应用图标" width="112" height="112">
+                        <p class="eyebrow">为 macOS 打造</p>
+                    </div>
+                    <h2>把 GitHub 收藏库<br>放在自己的 Mac 上。</h2>
+                    <p class="native-copy">
+                        收藏的仓库集中在 Mac 上，随时可以查找、阅读，也可以接入你信任的 AI 模型。
+                    </p>
+                </div>
+
+                <ul class="native-proof-list" aria-label="Starcat 的技术特点">
+                    <li class="native-proof">
+                        <span class="native-proof-icon" aria-hidden="true"><i data-lucide="command"></i></span>
+                        <div>
+                            <h3>原生体验</h3>
+                            <p>原生 SwiftUI 界面，支持键盘导航，沿用熟悉的 macOS 窗口行为。</p>
+                            <div class="native-proof-tags" aria-label="原生技术">
+                                <span>SwiftUI</span>
+                                <span>macOS 15+</span>
+                                <span>支持键盘操作</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="native-proof">
+                        <span class="native-proof-icon" aria-hidden="true"><i data-lucide="database"></i></span>
+                        <div>
+                            <h3>本地存储</h3>
+                            <p>收藏库在本机读写，凭据由系统保护。</p>
+                            <div class="native-proof-tags" aria-label="本地技术">
+                                <span>SQLite</span>
+                                <span>Keychain</span>
+                                <span>本地优先</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="native-proof">
+                        <span class="native-proof-icon" aria-hidden="true"><i data-lucide="sparkles"></i></span>
+                        <div>
+                            <h3>AI 辅助</h3>
+                            <p>使用自己的模型，从 AI 回答追溯到仓库中的证据。</p>
+                            <div class="native-proof-tags" aria-label="AI 能力">
+                                <span>BYOK AI</span>
+                                <span>Ollama</span>
+                                <span>可追溯引用的 RAG</span>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="faq-layout shell">
+                <header data-reveal>
+                    <p class="eyebrow">使用须知</p>
+                    <h2 class="section-heading">下载前常见问题</h2>
+                    <p class="section-copy">了解系统要求、隐私与订阅方式。</p>
+                </header>
+
+                <div class="faq-list" data-reveal>
+                    <details class="faq-item">
+                        <summary>Starcat 支持哪些 Mac？</summary>
+                        <p>Starcat 支持 macOS 15 或更新版本。Mac App Store 版本适用于 Apple Silicon 与 Intel Mac。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>我的收藏库存在哪里？</summary>
+                        <p>仓库缓存、标签、笔记和状态存放在这台 Mac 上。GitHub Token 和 AI 服务密钥由 macOS 钥匙串保护。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Starcat 提供 AI 账号吗？</summary>
+                        <p>不提供。Starcat 采用 BYOK：你可配置受支持的服务或本地 Ollama 模型，自行管理用量。</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>如何购买和管理 Pro？</summary>
+                        <p>Starcat Pro 通过 Apple App 内购买提供。使用 Apple ID 管理订阅和恢复购买。</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="final-cta">
+            <div class="final-panel shell" data-reveal>
+                <div>
+                    <h2>让收藏真正用得起来</h2>
+                    <p>下载 Starcat for GitHub，把收藏的仓库变成随时能找到、能读懂的知识库。</p>
+                </div>
+                <a
+                    class="app-store-badge"
+                    href="https://apps.apple.com/cn/app/starcat-for-github/id6788809803?mt=12"
+                    data-appstore-deeplink="macappstore://itunes.apple.com/app/id6788809803?mt=12"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="在 Mac App Store 下载 Starcat for GitHub"
+                >
+                    <img
+                        src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83"
+                        alt="从 Mac App Store 下载"
+                        width="204"
+                        height="54"
+                        loading="lazy"
+                    >
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="shell">
+            <div class="footer-main">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./starcat-logo.png" alt="" width="38" height="38">
+                        <span>Starcat</span>
+                    </div>
+                    <p class="footer-copy">
+                        原生 macOS 应用，把 GitHub 星标变成可搜索、本地优先的知识库。
+                    </p>
+                </div>
+                <div>
+                    <div class="footer-heading">产品</div>
+                    <nav class="footer-links" aria-label="产品链接">
+                        <a href="#why">为什么用 Starcat</a>
+                        <a href="#inside">功能</a>
+                        <a href="#workspace">知识库问答</a>
+                        <a href="#star-history">Star 历史卡片</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="https://starcat.mintlify.app/zh-Hans/getting-started/quickstart" target="_blank" rel="noopener noreferrer">用户手册</a>
+                    </nav>
+                </div>
+                <div>
+                    <div class="footer-heading">支持</div>
+                    <nav class="footer-links" aria-label="支持链接">
+                        <a href="./support.html">支持</a>
+                        <a href="./privacy.html">隐私政策</a>
+                        <a href="./eula.html">用户协议</a>
+                        <a href="mailto:dong4j@gmail.com">联系</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Starcat。保留所有权利。</span>
+                <div class="footer-meta">
+                    <span>macOS 15+</span>
+                    <span>可在 Mac App Store 下载</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="image-lightbox" id="image-lightbox" aria-label="产品截图大图">
+        <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="关闭大图">
+            <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <img class="image-lightbox-image" id="image-lightbox-image" alt="">
+    </dialog>
+
+    <script defer src="./index2.js"></script>
+</body>
+</html>

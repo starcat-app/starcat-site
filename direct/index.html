@@ -170,7 +170,6 @@
         .feature-icon .lucide { width: 20px; height: 20px; }
         .tech-icon .lucide { width: 24px; height: 24px; }
         .pricing-features .lucide { width: 16px; height: 16px; color: var(--color-cta); }
-        .bento-card-arrow .lucide { width: 14px; height: 14px; }
         ::selection { background: rgba(125, 211, 252, 0.28); color: var(--color-text); }
 
         /* ==================================================================
@@ -302,11 +301,7 @@
         .bento-card::before { content: ''; position: absolute; top: 0; left: 20px; right: 20px; height: 1px; background: linear-gradient(90deg, transparent, var(--color-border-hover), transparent); }
         .bento-card-icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
         .bento-card-icon--green { background: rgba(125, 211, 252, 0.12); color: #7DD3FC; }
-        .bento-card-icon--blue  { background: rgba(245, 208, 111, 0.12); color: #F5D06F; }
         .bento-card-icon--violet{ background: rgba(167, 139, 250, 0.12); color: #A78BFA; }
-        .bento-card-icon--amber { background: rgba(251, 191, 36, 0.12); color: #FBBF24; }
-        .bento-card-arrow { display: inline-flex; align-items: center; gap: 6px; margin: 16px 0 8px; font-size: var(--fs-caption); color: var(--color-text-muted); }
-        .bento-card-pain { font-size: var(--fs-small); font-weight: 500; color: var(--color-text-secondary); margin-bottom: 4px; }
         .bento-card-solution { font-size: var(--fs-h3); font-weight: 700; color: var(--color-text); line-height: 1.3; }
         .bento-card-desc { font-size: var(--fs-small); color: var(--color-text-muted); margin-top: 8px; line-height: 1.5; }
         @media (max-width: 767px) { .bento-grid { grid-template-columns: 1fr; } .bento-card { padding: 24px; } }
@@ -652,6 +647,7 @@
         }
     </style>
     <link rel="stylesheet" href="./star-history.css">
+    <link rel="stylesheet" href="./workflows.css">
     <script defer src="./star-history.js"></script>
 </head>
 <body class="is-loading">
@@ -667,7 +663,7 @@
             <a href="#tech" class="nav-link">Tech</a>
             <a href="#pricing" class="nav-link">Pricing</a>
             <a href="#faq" class="nav-link">FAQ</a>
-            <a href="https://starcat.mintlify.app" class="nav-link" target="_blank" rel="noopener noreferrer">Docs</a>
+            <a href="https://starcat.mintlify.app/getting-started/quickstart" class="nav-link" target="_blank" rel="noopener noreferrer">Docs</a>
             <a href="./blog/" class="nav-link">Blog</a>
             <a href="./privacy.html" class="nav-link">Privacy</a>
             <a href="./changelog.html" class="nav-link">Changelog</a>
@@ -689,8 +685,8 @@
                 into a <span class="highlight">searchable AI knowledge base</span>
             </h1>
             <p class="hero-desc">
-                Starcat is a macOS native app that helps you organize, understand,
-                rediscover, and evaluate every starred GitHub repo — local-first, AI-powered.
+                Starcat is a native macOS app for your GitHub Stars. Pick up where you left off with a repository,
+                ask a question about your library, or find a Skill worth keeping.
             </p>
             <div class="hero-actions">
                 <a href="https://github.com/starcat-app/Starcat/releases/latest" class="btn-primary" role="button" data-download-open>
@@ -706,9 +702,14 @@
                     GitHub
                 </a>
             </div>
-            <div class="hero-banner fade-in">
-                <img src="sc-banner.webp" alt="Starcat main interface screenshot" width="3428" height="2170">
-            </div>
+            <nav class="hero-workflow-links" aria-label="Explore Direct workflows">
+                <a class="workflow-link" href="#repo-workspace">Go from a repository to the workspace</a>
+                <a class="workflow-link" href="#skill-workspace">Discover and manage Skills</a>
+            </nav>
+            <figure class="hero-banner workflow-media workflow-media--hero">
+                <img src="./media/repository-window-zh-hans.webp" width="1280" height="724" fetchpriority="high" decoding="async" alt="Starcat’s three-column repository browser with a category sidebar, repository list, and empty detail pane">
+                <figcaption>Three-column repository browser · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/repository-window-zh-hans.webp" aria-label="Full-size repository browser screenshot">Full size</a></figcaption>
+            </figure>
             <div class="hero-badges">
                 <div class="hero-badge">
                     <div class="hero-badge-value">macOS 15+</div>
@@ -730,57 +731,62 @@
         </div>
     </section>
 
-    <!-- Problem → Solution Bento Grid -->
+    <!-- The version note separates the accepted main-window workflow from the stable download. -->
     <section class="section" id="solutions" aria-labelledby="solutions-title">
         <div class="section-inner">
-            <div class="section-label fade-in">Problem &amp; Solution</div>
-            <h2 class="section-title fade-in" id="solutions-title">Your stars won't gather dust</h2>
-            <p class="section-subtitle fade-in" style="margin-bottom:48px">
-                Every developer has been there. Starcat solves these with AI + local-first design.
-            </p>
+            <div class="section-label fade-in">Direct workflows</div>
+            <h2 class="section-title fade-in" id="solutions-title">What do you want to do with that repo?</h2>
+            <p class="section-subtitle workflow-intro fade-in">The integrated workspace and category history settings shown here are part of the Direct 1.9.9 Beta cycle, not the current stable download.</p>
 
             <div class="bento-grid">
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--green"><i data-lucide="search"></i></div>
-                    <p class="bento-card-pain">You starred thousands of repos, but finding one takes forever</p>
-                    <div class="bento-card-arrow"><i data-lucide="arrow-right"></i> Starcat's solution</div>
-                    <h3 class="bento-card-solution">FTS5 Full-Text Search</h3>
-                    <p class="bento-card-desc">
-                        Full-text index across repo name, description, topics, and notes.
-                        Natural language + structured filters — results in milliseconds.
-                    </p>
-                </div>
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--blue"><i data-lucide="sparkles"></i></div>
-                    <p class="bento-card-pain">You revisit a star months later and can't remember why you saved it</p>
-                    <div class="bento-card-arrow"><i data-lucide="arrow-right"></i> Starcat's solution</div>
-                    <h3 class="bento-card-solution">AI-Generated Structured Summaries</h3>
-                    <p class="bento-card-desc">
-                        AI reads the README and produces a summary: what it does, what problem it solves,
-                        what tech stack it uses — your "aha moment" preserved forever.
-                    </p>
-                </div>
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--violet"><i data-lucide="tag"></i></div>
-                    <p class="bento-card-pain">Manual tagging is tedious; skipping tags means never finding repos again</p>
-                    <div class="bento-card-arrow"><i data-lucide="arrow-right"></i> Starcat's solution</div>
-                    <h3 class="bento-card-solution">AI Smart Tag Suggestions</h3>
-                    <p class="bento-card-desc">
-                        AI analyzes repo content and suggests 3-8 tags with confidence scores.
-                        14 preset taxonomies, auto synonym detection. Just click confirm.
-                    </p>
-                </div>
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--amber"><i data-lucide="bell"></i></div>
-                    <p class="bento-card-pain">Your starred libraries release updates — you hear it from others first</p>
-                    <div class="bento-card-arrow"><i data-lucide="arrow-right"></i> Starcat's solution</div>
-                    <h3 class="bento-card-solution">Release Tracking &amp; Notifications</h3>
-                    <p class="bento-card-desc">
-                        Subscribe to repos you care about. Push notifications on new releases.
-                        Unified timeline view with read/unread state.
-                    </p>
-                </div>
+                <article class="bento-card workflow-card fade-in" id="repo-workspace" aria-labelledby="repo-workspace-title">
+                    <div class="bento-card-icon bento-card-icon--green" aria-hidden="true"><i data-lucide="panels-top-left"></i></div>
+                    <h3 class="bento-card-solution" id="repo-workspace-title">Go from a repository to the workspace</h3>
+                    <ol class="bento-card-desc workflow-steps">
+                        <li>Find a repository in your Stars or Explore. Read its README, then add it to your Knowledge Base if you want to include it in Q&amp;A.</li>
+                        <li>Open the workspace from the bottom of the main window. Use Knowledge Q&amp;A (RAG) to ask about indexed repositories and inspect citations, or switch to Agent for a multi-step task with its own context. Both AI workflows require Pro.</li>
+                        <li>Collapse the workspace to return to the same repository and scroll position. Switching workspace views or collapsing the panel keeps your session and draft.</li>
+                    </ol>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/knowledge-base/rag-workspace">Knowledge Q&amp;A guide</a>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/agent-workspace/overview">Agent workspace guide</a>
+                    <figure class="workflow-media">
+                        <img src="./media/rag-workspace-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Empty RAG session in the Starcat main window, with a conversation list, question field, and citations panel">
+                        <figcaption>RAG workspace · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/rag-workspace-zh-hans.webp" aria-label="Full-size RAG workspace screenshot">Full size</a></figcaption>
+                    </figure>
+                    <figure class="workflow-media">
+                        <img src="./media/agent-workspace-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Starcat Agent workspace showing the task editor and inspector before a run starts">
+                        <figcaption>Agent workspace · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/agent-workspace-zh-hans.webp" aria-label="Full-size Agent workspace screenshot">Full size</a></figcaption>
+                    </figure>
+                    <figure class="workflow-media">
+                        <img src="./media/repository-detail-zh-hans.webp" width="1280" height="724" loading="lazy" decoding="async" alt="The public Starcat repository selected in the list, with its metadata, actions, and README in the right pane">
+                        <figcaption>Public repository and README · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/repository-detail-zh-hans.webp" aria-label="Full-size repository detail screenshot">Full size</a></figcaption>
+                    </figure>
+                </article>
+
+                <article class="bento-card workflow-card fade-in" id="skill-workspace" aria-labelledby="skill-workspace-title">
+                    <div class="bento-card-icon bento-card-icon--violet" aria-hidden="true"><i data-lucide="package-open"></i></div>
+                    <h3 class="bento-card-solution" id="skill-workspace-title">Discover and manage Skills</h3>
+                    <ol class="bento-card-desc workflow-steps">
+                        <li>Start with Skills in a GitHub repository. Preview <code>SKILL.md</code> and the files before importing.</li>
+                        <li>Use the Direct workspace’s local Skill library to review imports from a repository or disk and manage copies for supported tools such as Codex and Claude Code.</li>
+                    </ol>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/manage-stars/skills">Repository and local Skills guide</a>
+                    <figure class="workflow-media">
+                        <img src="./media/skill-management-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Starcat’s on-device Skill library showing a selected Skill and its usage locations">
+                        <figcaption>Local Skill library · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/skill-management-zh-hans.webp" aria-label="Full-size local Skill library screenshot">Full size</a></figcaption>
+                    </figure>
+                </article>
             </div>
+
+            <article class="bento-card workflow-card workflow-history fade-in" id="category-history" aria-labelledby="category-history-title">
+                <h3 class="bento-card-solution" id="category-history-title">Choose how far back categories go</h3>
+                <p class="bento-card-desc">In Settings → General → Category history scope, choose Unlimited, Past year, or Current year. Select the categories it applies to: All Starred Repositories, Weekly, Daily Recommendations, Linux.do, X Projects, Awesome, or Daily Briefings. The setting stays on this Mac and filters only those lists, counts, and in-category searches. It doesn’t delete history or narrow global search. To see older items again, deselect the category or choose Unlimited.</p>
+                <a class="workflow-link" href="https://starcat.mintlify.app/settings/general">General settings guide</a>
+                <figure class="workflow-media">
+                    <img src="./media/category-history-scope-zh-hans.webp" width="960" height="480" loading="lazy" decoding="async" alt="Category history scope showing Current year as the example range and the expanded list of seven applicable categories">
+                    <figcaption>Category history scope · Direct development preview · Simplified Chinese UI · <a class="workflow-link" href="./media/category-history-scope-zh-hans.webp" aria-label="Full-size category history scope screenshot">Full size</a></figcaption>
+                </figure>
+            </article>
         </div>
     </section>
 
@@ -790,7 +796,7 @@
             <div class="section-label fade-in">Product in Motion</div>
             <h2 class="section-title fade-in" id="demo-title">See how Starcat turns stars into working knowledge</h2>
             <p class="section-subtitle fade-in" style="margin-bottom:36px">
-                Three short tours, from everyday organization to evidence-grounded AI workflows.
+                Three short tours of repository organization, AI chat, and discovery. The videos show an earlier interface.
             </p>
 
             <div class="demo-shell fade-in" data-video-showcase>
@@ -802,18 +808,18 @@
                             <span class="demo-tab-desc">Browse, filter, and move through thousands of stars without losing context.</span>
                         </span>
                     </button>
-                    <button class="demo-tab" id="demo-tab-understand" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat2.mp4" data-video-poster="media/starcat-understand.webp" data-video-title="Understand with evidence" data-video-duration="00:28">
+                    <button class="demo-tab" id="demo-tab-understand" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat2.mp4" data-video-poster="media/starcat-understand.webp" data-video-title="Ask about a repository" data-video-duration="00:28">
                         <span class="demo-tab-number">02</span>
                         <span>
-                            <span class="demo-tab-title">Understand with evidence</span>
-                            <span class="demo-tab-desc">Inspect metadata, plans, citations, and RAG health in one focused workspace.</span>
+                            <span class="demo-tab-title">Ask about a repository</span>
+                            <span class="demo-tab-desc">Ask a question with repository context using its AI chat.</span>
                         </span>
                     </button>
-                    <button class="demo-tab" id="demo-tab-explore" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat3.mp4" data-video-poster="media/starcat-explore.webp" data-video-title="Search, ask, and explore" data-video-duration="00:29">
+                    <button class="demo-tab" id="demo-tab-explore" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat3.mp4" data-video-poster="media/starcat-explore.webp" data-video-title="Explore beyond your Stars" data-video-duration="00:29">
                         <span class="demo-tab-number">03</span>
                         <span>
-                            <span class="demo-tab-title">Search, ask, and explore</span>
-                            <span class="demo-tab-desc">Move from global search to AI-assisted analysis without leaving the app.</span>
+                            <span class="demo-tab-title">Explore beyond your Stars</span>
+                            <span class="demo-tab-desc">Browse trends and discovery feeds in the app.</span>
                         </span>
                     </button>
                 </div>
@@ -1139,7 +1145,7 @@
                 <div class="tech-card fade-in">
                     <div class="tech-icon" style="background:rgba(251,191,36,0.1);color:#FBBF24"><i data-lucide="monitor"></i></div>
                     <h3 class="tech-name">Focused on macOS</h3>
-                    <p class="tech-desc">A dedicated macOS 15+ app shaped around three-column windows, the menu bar, keyboard shortcuts, and focused desktop reading</p>
+                    <p class="tech-desc">A dedicated macOS 15+ app with three-column repository browsing, the menu bar, keyboard shortcuts, and focused desktop reading</p>
                 </div>
             </div>
         </div>
@@ -1531,7 +1537,7 @@
                 <div>
                     <div class="footer-heading">Resources</div>
                     <div class="footer-list">
-                        <a href="https://starcat.mintlify.app" class="footer-link" target="_blank" rel="noopener noreferrer">Docs</a>
+                        <a href="https://starcat.mintlify.app/getting-started/quickstart" class="footer-link" target="_blank" rel="noopener noreferrer">User Guide</a>
                         <a href="/support/" class="footer-link">Support</a>
                         <a href="blog/" class="footer-link">Blog</a>
                         <a href="changelog.html" class="footer-link">Changelog</a>
