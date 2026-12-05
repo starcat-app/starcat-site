@@ -225,7 +225,6 @@
         .pricing-features .lucide { width: 16px; height: 16px; color: var(--color-cta); }
 
         /* Bento 箭头图标 */
-        .bento-card-arrow .lucide { width: 14px; height: 14px; }
 
         /* 选中色 */
         ::selection {
@@ -713,30 +712,10 @@
         }
 
         .bento-card-icon--green { background: rgba(125, 211, 252, 0.12); color: #7DD3FC; }
-        .bento-card-icon--blue  { background: rgba(245, 208, 111, 0.12); color: #F5D06F; }
         .bento-card-icon--violet{ background: rgba(167, 139, 250, 0.12); color: #A78BFA; }
-        .bento-card-icon--amber { background: rgba(251, 191, 36, 0.12); color: #FBBF24; }
 
-        .bento-card-arrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            margin: 16px 0 8px;
-            font-size: var(--fs-caption);
-            color: var(--color-text-muted);
-        }
 
-        .bento-card-arrow i {
-            width: 14px;
-            height: 14px;
-        }
 
-        .bento-card-pain {
-            font-size: var(--fs-small);
-            font-weight: 500;
-            color: var(--color-text-secondary);
-            margin-bottom: 4px;
-        }
 
         .bento-card-solution {
             font-size: var(--fs-h3);
@@ -2260,6 +2239,7 @@
         }
     </style>
     <link rel="stylesheet" href="./star-history.css">
+    <link rel="stylesheet" href="./workflows.css">
     <script defer src="./star-history.js"></script>
 </head>
 <body class="is-loading">
@@ -2277,7 +2257,7 @@
             <a href="#tech" class="nav-link">技术</a>
             <a href="#pricing" class="nav-link">价格</a>
             <a href="#faq" class="nav-link">FAQ</a>
-            <a href="https://starcat.mintlify.app/zh-Hans" class="nav-link" target="_blank" rel="noopener noreferrer">文档</a>
+            <a href="https://starcat.mintlify.app/zh-Hans/getting-started/quickstart" class="nav-link" target="_blank" rel="noopener noreferrer">文档</a>
             <a href="./privacy-zh.html" class="nav-link">隐私</a>
             <a href="./changelog-zh.html" class="nav-link">更新记录</a>
             <a href="./index.html" class="nav-link" title="Switch to English">🇺🇸</a>
@@ -2307,8 +2287,8 @@
                 转化为<span class="highlight">可搜索的 AI 知识库</span>
             </h1>
             <p class="hero-desc">
-                Starcat 是一款 macOS 原生应用，帮助你整理、理解、找回和评估
-                每一个收藏的 GitHub 仓库——本地优先，AI 驱动。
+                Starcat 是一款 macOS 原生 GitHub 星标管理工具。
+                从收藏的仓库接着读、提问，或找到值得导入的 Skill。
             </p>
             <div class="hero-actions">
                 <a href="https://github.com/starcat-app/Starcat/releases/latest" class="btn-primary" role="button" data-download-open>
@@ -2324,13 +2304,14 @@
                     GitHub 开源仓库
                 </a>
             </div>
-            <div class="hero-banner fade-in">
-                <img
-                    src="sc-banner.webp"
-                    alt="Starcat 应用主界面截图"
-                    width="3428" height="2170"
-                >
-            </div>
+            <nav class="hero-workflow-links" aria-label="查看 Direct 使用路径">
+                <a class="workflow-link" href="#repo-workspace">从仓库进入工作台</a>
+                <a class="workflow-link" href="#skill-workspace">发现并管理 Skill</a>
+            </nav>
+            <figure class="hero-banner workflow-media workflow-media--hero">
+                <img src="./media/repository-window-zh-hans.webp" width="1280" height="724" fetchpriority="high" decoding="async" alt="Starcat 的三栏仓库浏览界面：分类侧栏、仓库列表和未选中仓库时的详情区">
+                <figcaption>三栏仓库浏览 · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/repository-window-zh-hans.webp" aria-label="查看三栏仓库浏览原图">查看原图</a></figcaption>
+            </figure>
             <div class="hero-badges">
                 <div class="hero-badge">
                     <div class="hero-badge-value">macOS 15+</div>
@@ -2352,82 +2333,62 @@
         </div>
     </section>
 
-    <!-- ==================================================================
-     * 痛点 → 解决方案 Bento Grid
-     * ================================================================== -->
+    <!-- 版本提示区分已验收的主窗口操作流程与当前稳定版下载。 -->
     <section class="section" id="solutions" aria-labelledby="solutions-title">
         <div class="section-inner">
-            <div class="section-label fade-in">Problem &amp; Solution</div>
-            <h2 class="section-title fade-in" id="solutions-title">你的收藏夹，不再吃灰</h2>
-            <p class="section-subtitle fade-in" style="margin-bottom:48px">
-                每个开发者都遇到过这些问题。Starcat 用 AI + 本地优先的方式，逐一解决。
-            </p>
+            <div class="section-label fade-in">Direct 使用路径</div>
+            <h2 class="section-title fade-in" id="solutions-title">找到仓库后，你想做什么？</h2>
+            <p class="section-subtitle workflow-intro fade-in">这里介绍的主窗口工作区和分类历史范围属于 Direct 1.9.9 Beta 迭代，不是当前稳定版的功能。</p>
 
             <div class="bento-grid">
-                <!-- 卡片 1: 收藏太多找不到 → FTS5 全文搜索 -->
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--green">
-                        <i data-lucide="search"></i>
-                    </div>
-                    <p class="bento-card-pain">收藏了上千个仓库，想找一个却翻半天</p>
-                    <div class="bento-card-arrow">
-                        <i data-lucide="arrow-right"></i> Starcat 的解法
-                    </div>
-                    <h3 class="bento-card-solution">FTS5 全文搜索引擎</h3>
-                    <p class="bento-card-desc">
-                        对仓库名、描述、Topics、笔记建立全文索引。支持自然语言查询和结构化组合过滤，
-                        毫秒级返回结果。
-                    </p>
-                </div>
+                <article class="bento-card workflow-card fade-in" id="repo-workspace" aria-labelledby="repo-workspace-title">
+                    <div class="bento-card-icon bento-card-icon--green" aria-hidden="true"><i data-lucide="panels-top-left"></i></div>
+                    <h3 class="bento-card-solution" id="repo-workspace-title">从仓库进入工作台</h3>
+                    <ol class="bento-card-desc workflow-steps">
+                        <li>在星标或探索中找到仓库，打开 README。想把这个仓库作为问答资料时，先把它加入知识库。</li>
+                        <li>从主窗口底部打开工作区。在知识库问答（RAG）中对已索引的仓库提问、查看引用；也可以切到 Agent 工作台，选择上下文后执行多步任务。两项 AI 能力均需要 Pro。</li>
+                        <li>收起工作区即可回到原来的仓库与滚动位置。切换分面或收起时，会话与草稿仍会保留。</li>
+                    </ol>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/zh-Hans/knowledge-base/rag-workspace">知识库问答手册</a>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/zh-Hans/agent-workspace/overview">Agent 工作台手册</a>
+                    <figure class="workflow-media">
+                        <img src="./media/rag-workspace-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Starcat 主窗口内的 RAG 空白会话，显示会话列表、提问输入框与引用面板">
+                        <figcaption>RAG 工作台 · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/rag-workspace-zh-hans.webp" aria-label="查看 RAG 工作台原图">查看原图</a></figcaption>
+                    </figure>
+                    <figure class="workflow-media">
+                        <img src="./media/agent-workspace-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Starcat 的 Agent 工作台，显示任务启动前的编辑区和任务检查器">
+                        <figcaption>Agent 工作台 · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/agent-workspace-zh-hans.webp" aria-label="查看 Agent 工作台原图">查看原图</a></figcaption>
+                    </figure>
+                    <figure class="workflow-media">
+                        <img src="./media/repository-detail-zh-hans.webp" width="1280" height="724" loading="lazy" decoding="async" alt="选中公开的 Starcat 仓库后，右侧显示仓库元数据、操作入口和 README">
+                        <figcaption>公开仓库与 README · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/repository-detail-zh-hans.webp" aria-label="查看仓库详情原图">查看原图</a></figcaption>
+                    </figure>
+                </article>
 
-                <!-- 卡片 2: 忘记为什么收藏 → AI 摘要 -->
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--blue">
-                        <i data-lucide="sparkles"></i>
-                    </div>
-                    <p class="bento-card-pain">三个月后点开一个 Star，不记得为什么收藏它</p>
-                    <div class="bento-card-arrow">
-                        <i data-lucide="arrow-right"></i> Starcat 的解法
-                    </div>
-                    <h3 class="bento-card-solution">AI 自动生成结构化摘要</h3>
-                    <p class="bento-card-desc">
-                        AI 阅读 README 后给出中文摘要：项目做什么、解决什么问题、
-                        技术栈是什么——你收藏时的"灵光一闪"不再丢失。
-                    </p>
-                </div>
-
-                <!-- 卡片 3: 分类全靠手动 → AI 标签推荐 -->
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--violet">
-                        <i data-lucide="tag"></i>
-                    </div>
-                    <p class="bento-card-pain">一个个手动打标签太累，不打又找不到</p>
-                    <div class="bento-card-arrow">
-                        <i data-lucide="arrow-right"></i> Starcat 的解法
-                    </div>
-                    <h3 class="bento-card-solution">AI 智能标签推荐</h3>
-                    <p class="bento-card-desc">
-                        AI 分析仓库内容后推荐 3-8 个标签，带置信度评分。
-                        支持 14 个预设分类体系，同义标签自动检测。你只需点确认。
-                    </p>
-                </div>
-
-                <!-- 卡片 4: 错过重要更新 → Release 追踪 -->
-                <div class="bento-card fade-in">
-                    <div class="bento-card-icon bento-card-icon--amber">
-                        <i data-lucide="bell"></i>
-                    </div>
-                    <p class="bento-card-pain">Star 的库更新了，你永远是从别人的推文里知道的</p>
-                    <div class="bento-card-arrow">
-                        <i data-lucide="arrow-right"></i> Starcat 的解法
-                    </div>
-                    <h3 class="bento-card-solution">Release 订阅追踪 + 通知</h3>
-                    <p class="bento-card-desc">
-                        订阅你关心的仓库，新版本发布时第一时间推送通知。
-                        时间线视图统一展示，已读/未读一目了然。
-                    </p>
-                </div>
+                <article class="bento-card workflow-card fade-in" id="skill-workspace" aria-labelledby="skill-workspace-title">
+                    <div class="bento-card-icon bento-card-icon--violet" aria-hidden="true"><i data-lucide="package-open"></i></div>
+                    <h3 class="bento-card-solution" id="skill-workspace-title">发现并管理 Skill</h3>
+                    <ol class="bento-card-desc workflow-steps">
+                        <li>从 GitHub 仓库详情打开 Skills，先预览 <code>SKILL.md</code> 与文件，再决定是否导入。</li>
+                        <li>打开 Direct 工作区的本机 Skill 库，确认从仓库或磁盘导入的内容，并管理供 Codex、Claude Code 等受支持工具使用的副本。</li>
+                    </ol>
+                    <a class="workflow-link" href="https://starcat.mintlify.app/zh-Hans/manage-stars/skills">仓库与本机 Skill 手册</a>
+                    <figure class="workflow-media">
+                        <img src="./media/skill-management-zh-hans.webp" width="2880" height="1630" loading="lazy" decoding="async" alt="Starcat 的本机 Skill 库，显示一个已选中的 Skill 和它的使用位置">
+                        <figcaption>本机 Skill 库 · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/skill-management-zh-hans.webp" aria-label="查看本机 Skill 库原图">查看原图</a></figcaption>
+                    </figure>
+                </article>
             </div>
+
+            <article class="bento-card workflow-card workflow-history fade-in" id="category-history" aria-labelledby="category-history-title">
+                <h3 class="bento-card-solution" id="category-history-title">决定哪些分类只看近期内容</h3>
+                <p class="bento-card-desc">前往「设置 → 通用 → 分类历史范围」，选择「不限」「最近一年」或「本年度」，再勾选适用分类：星标下的全部仓库、周刊、每日推荐、Linux.do、X 项目、Awesome 或每日热点。设置仅保存在本机，只影响所选分类的列表、计数和分类内搜索，不删除历史，也不改变全局搜索。想重新查看旧记录，在设置里取消该分类或改回「不限」。</p>
+                <a class="workflow-link" href="https://starcat.mintlify.app/zh-Hans/settings/general">通用设置手册</a>
+                <figure class="workflow-media">
+                    <img src="./media/category-history-scope-zh-hans.webp" width="960" height="480" loading="lazy" decoding="async" alt="分类历史范围设置，图中以本年度为例，展开显示七个适用分类">
+                    <figcaption>分类历史范围 · Direct 开发预览 · 简体中文界面 · <a class="workflow-link" href="./media/category-history-scope-zh-hans.webp" aria-label="查看分类历史范围设置原图">查看原图</a></figcaption>
+                </figure>
+            </article>
         </div>
     </section>
 
@@ -2437,7 +2398,7 @@
             <div class="section-label fade-in">产品实录</div>
             <h2 class="section-title fade-in" id="demo-title">看 Starcat 如何把 Stars 变成可用的知识</h2>
             <p class="section-subtitle fade-in" style="margin-bottom:36px">
-                三段短视频，从日常整理到有证据支撑的 AI 工作流。
+                三段短片演示仓库整理、AI 对话与探索，录制界面为较早版本。
             </p>
 
             <div class="demo-shell fade-in" data-video-showcase>
@@ -2449,18 +2410,18 @@
                             <span class="demo-tab-desc">浏览、筛选和管理上千个 Stars，同时始终保留仓库上下文。</span>
                         </span>
                     </button>
-                    <button class="demo-tab" id="demo-tab-understand-zh" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel-zh" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat2.mp4" data-video-poster="media/starcat-understand.webp" data-video-title="带着证据理解仓库" data-video-duration="00:28">
+                    <button class="demo-tab" id="demo-tab-understand-zh" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel-zh" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat2.mp4" data-video-poster="media/starcat-understand.webp" data-video-title="就当前仓库提问" data-video-duration="00:28">
                         <span class="demo-tab-number">02</span>
                         <span>
-                            <span class="demo-tab-title">带着证据理解仓库</span>
-                            <span class="demo-tab-desc">在一个工作台查看元数据、执行计划、引用证据和 RAG 健康状态。</span>
+                            <span class="demo-tab-title">就当前仓库提问</span>
+                            <span class="demo-tab-desc">在仓库 AI 对话中结合当前仓库的内容提问。</span>
                         </span>
                     </button>
-                    <button class="demo-tab" id="demo-tab-explore-zh" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel-zh" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat3.mp4" data-video-poster="media/starcat-explore.webp" data-video-title="搜索、提问、继续探索" data-video-duration="00:29">
+                    <button class="demo-tab" id="demo-tab-explore-zh" type="button" role="tab" aria-selected="false" aria-controls="demo-player-panel-zh" data-video-tab data-video-src="https://cdn.dong4j.site/source/image/Starcat3.mp4" data-video-poster="media/starcat-explore.webp" data-video-title="探索星标以外的项目" data-video-duration="00:29">
                         <span class="demo-tab-number">03</span>
                         <span>
-                            <span class="demo-tab-title">搜索、提问、继续探索</span>
-                            <span class="demo-tab-desc">从全局搜索进入 AI 辅助分析，全程无需离开 Starcat。</span>
+                            <span class="demo-tab-title">探索星标以外的项目</span>
+                            <span class="demo-tab-desc">在应用内浏览趋势榜和发现栏目。</span>
                         </span>
                     </button>
                 </div>
@@ -2866,7 +2827,7 @@
                     </div>
                     <h3 class="tech-name">macOS 专注体验</h3>
                     <p class="tech-desc">
-                        macOS 15+ 专属版本，围绕三栏窗口、菜单栏、快捷键和桌面阅读体验打磨
+                        macOS 15+ 原生应用，支持三栏仓库浏览、菜单栏、快捷键和桌面阅读
                     </p>
                 </div>
             </div>
@@ -3269,7 +3230,7 @@
                 <div>
                     <div class="footer-heading">Resources</div>
                     <div class="footer-list">
-                        <a href="https://starcat.mintlify.app/zh-Hans" class="footer-link" target="_blank" rel="noopener noreferrer">用户文档</a>
+                        <a href="https://starcat.mintlify.app/zh-Hans/getting-started/quickstart" class="footer-link" target="_blank" rel="noopener noreferrer">用户手册</a>
                         <a href="/support/zh.html" class="footer-link">支持</a>
                         <a href="changelog-zh.html" class="footer-link">更新记录</a>
                         <a href="privacy-zh.html" class="footer-link">隐私政策</a>
