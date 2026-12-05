@@ -8,6 +8,7 @@ Release notes for the Mac App Store edition of Starcat.
 
 - Main-window workspace: Open Knowledge Base from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
 - Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
+- iCloud sync: Continue organizing repositories across two Macs with the same iCloud and GitHub accounts. Off by default, it covers tag links, notes, read status, Knowledge Base state, and Release subscriptions; search history must be enabled separately.
 - Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.
 - Profile language mix: The sidebar shows a language distribution bar with names and percentages on hover, sharing statistics with profile share cards.
 - Contribution graph: Click the sidebar graph to switch effects or turn it off. View the full year or the past 30, 60, or 90 days, and hover over a day for commit, pull request, review, and issue counts.
