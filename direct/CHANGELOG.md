@@ -6,6 +6,8 @@ All notable changes to Starcat are summarized here for release notes.
 
 ### New
 
+- Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
+- Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
 - Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.
 - Profile language mix: The sidebar shows a language distribution bar with names and percentages on hover, sharing statistics with profile share cards.
 - Contribution graph: Click the sidebar graph to switch effects or turn it off. View the full year or the past 30, 60, or 90 days, and hover over a day for commit, pull request, review, and issue counts.
@@ -91,6 +93,8 @@ All notable changes to Starcat are summarized here for release notes.
 
 ### Improvements
 
+- Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
+- Sidebar idle performance: Reduces background animation activity while keeping color transitions when selecting repositories.
 - Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.
 - Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
@@ -126,7 +130,6 @@ All notable changes to Starcat are summarized here for release notes.
 - Repository access protection: Preserve notes, tags, conversations, and generated results when a repository becomes unavailable or is replaced by a same-named repository, with manual recheck available.
 - Smart collection editor: Keep common filters always visible and add language, tag, and other conditions on demand for a clearer editing path.
 - Escape handling: Close the topmost popup first, making cancellation consistent across organization, evaluation, settings, auth, and detail panels.
-- Recommendation details: Adjusts reason text sizing and makes the interest-feedback entry easier to reach.
 - Skill update previews: Show only linked installations affected by an update, reducing the risk of changing unrelated Skills.
 
 ### Fixes
@@ -186,9 +189,18 @@ All notable changes to Starcat are summarized here for release notes.
 
 ## 1.9.9-待发布
 
+### New
+
+- Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
+- Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
+
+### Improvements
+
+- Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
+- Sidebar idle performance: Reduces background animation activity while keeping color transitions when selecting repositories.
+
 ### Fixes
 
-- Repository list pagination: Reduces card and scrollbar jumps when loading more repositories, keeping the current view stable.
 - Activity avatars: Unstar events show the repository avatar consistently with the detail view.
 - Activity timeline transitions: Entering from another category smoothly shows cached content without a skeleton flash.
 - Global search navigation: Repository cards fill the space naturally after a temporarily pinned search result is dismissed.

@@ -6,6 +6,8 @@ Release notes for the Mac App Store edition of Starcat.
 
 ### New
 
+- Main-window workspace: Open Knowledge Base from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
+- Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
 - Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.
 - Profile language mix: The sidebar shows a language distribution bar with names and percentages on hover, sharing statistics with profile share cards.
 - Contribution graph: Click the sidebar graph to switch effects or turn it off. View the full year or the past 30, 60, or 90 days, and hover over a day for commit, pull request, review, and issue counts.
@@ -81,6 +83,8 @@ Release notes for the Mac App Store edition of Starcat.
 
 ### Improvements
 
+- Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
+- Sidebar idle performance: Reduces background animation activity while keeping color transitions when selecting repositories.
 - Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.
 - Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
