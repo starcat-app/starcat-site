@@ -7,7 +7,9 @@ All notable changes to Starcat are summarized here for release notes.
 ### New
 
 - Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
-- Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
+- Category history range: Choose a time range and which of seven categories it applies to, including starred repositories, Daily Picks, and Weekly. It filters category lists, counts, and searches while preserving full history and the global search scope. The CLI and MCP can read the setting.
+- GitHub account switching: Keep multiple accounts and switch directly from Settings or the main-window avatar menu. Local data stays separate for each account, and the account page shows counts for starred repositories, notes, tags, and more.
+- Appearance settings: Preview themes, text sizes, and Dock icons on a dedicated page. Glass and Enamel follow the light or dark appearance, and Direct also offers the App Store icon.
 - iCloud sync: Continue organizing repositories across two Macs with the same iCloud and GitHub accounts. Off by default, it covers tag links, notes, read status, Knowledge Base state, and Release subscriptions; search history must be enabled separately.
 - Awesome AI catalogs: Choose four actively maintained catalogs covering agent skills, agent engineering, open-source AI, and AI security tools.
 - Profile language mix: The sidebar shows a language distribution bar with names and percentages on hover, sharing statistics with profile share cards.
@@ -24,7 +26,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Linux.do discovery: Browse verified open-source projects by page, identify their source in other repository lists, and open the original Linux.do discussion from repository details.
 - Quick search across lists: Expand the middle-column search field to find repositories and activity across Manage, Explore, notifications, and more.
 - Repository license filters: Combine multiple licenses with other filters in the main window. Open a license from repository details or search results to see its rights and obligations.
-- Unstar data cleanup: Before unstarring, see which notes and tags will be deleted; library repositories can optionally leave the knowledge base, with a clear warning.
+- Unstar data cleanup: Clicking Unstar immediately shows which notes, tags, and other data will be deleted. If the repository is in the Knowledge Base, you can also choose to remove it there.
 - Daily Radar: Browse current and past reports by topic and switch dates with the edition calendar. Turn topics on or off in Settings. Each report has a locally generated cover.
 - Daily Radar report sharing: Create a public link to a report and cover, with copy and system sharing built in; existing links are restored after restarting and reused across users.
 
@@ -41,11 +43,11 @@ All notable changes to Starcat are summarized here for release notes.
 
 - Result source filters: Filter search results by keyword, semantic, GitHub, web, or Smart Find, with independent counts per source and cross-source deduplication.
 - Search content filtering: Hides inappropriate results by built-in rules, consistently across regular search, Smart Find, and cached results.
-- Repository Skill reading and translation: Read SKILL.md at full width with translation, save individual files, or download the full directory; copy an AI installation prompt from the rendered view. Installation always uses original files.
+- Repository Skill reading and translation: Read and translate SKILL.md at full width and switch smoothly between tabs. Download a file or the entire directory and reveal it in Finder, or copy an AI installation prompt from the reader. Installation uses original files.
 
   ![20261117204850_c3Oragn0](https://cdn.dong4j.site/source/image/20261117204850_c3Oragn0.webp)
 
-- Daily Picks: Personalized cards based on public Stars, with clickable sources and evidence; request new batches and control automatic display, with Pro-generated reasons.
+- Daily Picks: Browse personalized cards based on public Stars, with links to sources and evidence. Star a pick from its card or with the S key, and retry from the card if needed. Request fresh batches, control automatic display, or generate recommendation reasons with Pro.
 
   ![20261118031554_UOoX90r3](https://cdn.dong4j.site/source/image/20261118031554_UOoX90r3.webp)
 
@@ -76,7 +78,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Tag relationship graph: Explore connections between tags and starred repositories in a full-window graph with search, related-node highlighting, and incremental loading. Open a separate repository detail window from a project card.
 - Personal knowledge profile: Explore recent interests and accumulated knowledge in Insights, compare adjacent periods by topic, tag, or language, and inspect the underlying repositories.
 - Tag icons: Pick tag icons from the built-in offline icon library when editing a tag.
-- Gist management: Browse, edit, and delete multi-file Gists in the main window, with source previews and drafts; details use file-language colors and keep the header stable when switching.
+- Gist management: Browse, edit, and delete multi-file Gists in the main window with source previews and drafts. The three columns share the selected file’s accent color, and the header stays stable. Cards show the title’s first letter or digit in place of a generic file icon.
 
   ![20261129195707_dAfD38Cl](https://cdn.dong4j.site/source/image/20261129195707_dAfD38Cl.webp)
 
@@ -95,11 +97,11 @@ All notable changes to Starcat are summarized here for release notes.
 ### Improvements
 
 - Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
-- Sidebar idle performance: Reduces background animation activity while keeping color transitions when selecting repositories.
+- Sidebar idle performance: Reduces idle animations and pauses the contribution graph when the main window is fully covered or minimized. Repository selection still triggers a color transition.
 - Smart collections: Collection counts are calculated faster, reducing stalls when opening Home.
 - Local cache: Rebuildable caches use less disk space, and existing caches are upgraded automatically.
 - Release browser: Browse releases in a two-pane window matching the repository Skills workspace, search by repository or version, and read notes with the familiar README reader.
-- Release downloads: Filter files by name, platform, and processor architecture, with matching Mac installers shown first; track or stop downloads, retry failures, and reveal saved files in Finder.
+- Release downloads: Filter by filename, platform, and architecture, with matching Mac installers first. Attachments from Release subscriptions and Repository Insights save to Downloads, with numbered duplicates, inline progress, cancellation, retry, and Finder reveal.
 - Reading and input text: Markdown, previews, content editors, and placeholders consistently follow text-size preferences across the app; AI chats, notification details, and other edit and read entry points apply compact text sizes consistently.
 - Notes and AI panels: Edit or preview notes and review AI drafts in an overlay. Drag to resize the notes pane, expand the reader, or open a separate window.
 - Repository watch settings: Clearer subscription options and feedback, reauthorization guidance when permissions are missing, and refreshed counts after successful changes.
@@ -114,8 +116,8 @@ All notable changes to Starcat are summarized here for release notes.
 - Provider connection checks: Configurations are checked in the background when opening model settings; failures preserve your settings, and manual tests run immediately.
 - README image loading: Shows a theme-aware placeholder while large images and GIFs load, then displays the image when ready to avoid long blank areas.
 - GitHub attachment caching: Saves loaded README images and GIFs locally for faster repeat viewing, with storage included in image-cache statistics and cleanup.
-- Settings redesign: Reorganizes configuration groups and navigation, unifies layouts, and brings account, privacy, and Pro benefits into a clearer structure; the Direct edition also streamlines screensaver and update-channel controls.
-- Background organization entry: After closing repository grouping or tag organization, the middle column keeps showing the current phase and processed counts, with direct access to the task or results.
+- Settings redesign: Reorganizes navigation, unifies layouts, and groups account, privacy, and Pro benefits. The sidebar, search results, page introductions, and in-settings links use matching category icons. Direct also streamlines screensaver and update-channel controls.
+- Background organization entry: After closing repository grouping or tag organization, the more compact middle-column banner shows the current phase and processed counts and lets you return to the task or open the results.
 - AI organization workspaces: Uses more compact windows for repository grouping and tag organization, lets long content scroll within each panel, and restores session options to their values when the window opened.
 - Narrow middle column: Hides auxiliary text such as the last sync time when space runs out, keeping search, filter, and refresh controls visible while the full text remains available on hover.
 - Awesome source manager: Sources open from the list toolbar, with more compact cards. The panel keeps a fixed size as you work.
@@ -124,6 +126,7 @@ All notable changes to Starcat are summarized here for release notes.
 - Global search indexing: Semantic search no longer waits for index maintenance, reducing search latency.
 - Account menu: Removes duplicate entries and places profile refresh beside its relative timestamp in a more compact account panel.
 - List and detail transitions: Lists share alternating rows and hover feedback; details use loading skeletons and smooth transitions.
+- Repository action feedback: Colored dot animations confirm that you followed an author, starred a repository, or added it to the Knowledge Base. The stats row stays steady when the starred state changes.
 - Explore performance: Cached catalogs restore at launch, loaded pages survive category switches, and details appear before remaining metadata loads.
 - External Star alerts: Clicking the alert to sync immediately scrolls All Repositories to the top.
 - Account popover: Improve popover positioning and window adaptation.
@@ -193,13 +196,22 @@ All notable changes to Starcat are summarized here for release notes.
 ### New
 
 - Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
-- Category history range: Choose a time range and categories in Settings to narrow local lists, counts, and category searches without deleting history or changing global search.
+- Category history range: Choose a time range and which of seven categories it applies to, including starred repositories, Daily Picks, and Weekly. It filters category lists, counts, and searches while preserving full history and the global search scope. The CLI and MCP can read the setting.
+- GitHub account switching: Keep multiple accounts and switch directly from Settings or the main-window avatar menu. Local data stays separate for each account, and the account page shows counts for starred repositories, notes, tags, and more.
+- Appearance settings: Preview themes, text sizes, and Dock icons on a dedicated page. Glass and Enamel follow the light or dark appearance, and Direct also offers the App Store icon.
 - iCloud sync: Continue organizing repositories across two Macs with the same iCloud and GitHub accounts. Off by default, it covers tag links, notes, read status, Knowledge Base state, and Release subscriptions; search history must be enabled separately.
 
 ### Improvements
 
 - Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
-- Sidebar idle performance: Reduces background animation activity while keeping color transitions when selecting repositories.
+- Sidebar idle performance: Reduces idle animations and pauses the contribution graph when the main window is fully covered or minimized. Repository selection still triggers a color transition.
+- Settings navigation: Matching category icons make the sidebar, search results, page introductions, and in-settings links easier to scan in light and dark appearances.
+- Release attachment downloads: Attachments from Release subscriptions and Repository Insights save directly to Downloads, with numbered duplicates. Each row shows progress and lets you cancel, and saved files can be revealed in Finder.
+- Starring in Daily Picks: Click the star on a recommendation card or press S to star it. The card shows the result and lets you retry if it fails.
+- Repository action feedback: Colored dot animations confirm that you followed an author, starred a repository, or added it to the Knowledge Base.
+- Repository Skill reading and downloads: Switch smoothly between the document, files, and directory tabs. Completed downloads show the save location and can be revealed in Finder.
+- Gist card icons: Cards with a generic file icon now show the first letter or digit from the title, making them easier to identify.
+- AI organization progress: More compact text in the middle-column banner shows the current task and its progress.
 
 ### Fixes
 
@@ -207,6 +219,8 @@ All notable changes to Starcat are summarized here for release notes.
 - Activity timeline transitions: Entering from another category smoothly shows cached content without a skeleton flash.
 - Global search navigation: Repository cards fill the space naturally after a temporarily pinned search result is dismissed.
 - Repository category transitions: Returning to a previously visited category preserves loaded content and scroll position with a smooth transition.
+- Gist file colors: Switching files in the detail pane now updates the sidebar and middle column to match the selected file.
+- Stars in repository details: The stats row stays in place when the starred state changes, and clicking Unstar opens the confirmation immediately.
 
 ## 1.9.8-待发布
 
