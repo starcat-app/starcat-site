@@ -191,20 +191,20 @@ All notable changes to Starcat are summarized here for release notes.
 - Repository detail language: Statistics labels and dates consistently follow the app language, avoiding mixed-language presentation.
 - License validation: Accepts fractional-second timestamps from the licensing service, preventing valid licenses from failing validation because of date parsing.
 
-## 1.9.9-待发布
+## 1.9.9
 
 ### New
 
-- Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window; sessions and drafts remain available when switching, and closing the workspace restores your repository and scroll position.
-- Category history range: Choose a time range and which of seven categories it applies to, including starred repositories, Daily Picks, and Weekly. It filters category lists, counts, and searches while preserving full history and the global search scope. The CLI and MCP can read the setting.
+- Main-window workspace: Open Knowledge Base, Agent, and local Skills from the main window. Sessions and drafts stay in place when you switch, and closing the workspace restores your repository and scroll position.
+- Category history range: Choose a time range and where it applies: All Starred Repositories, Daily Picks, Weekly, Linux.do, X Projects, Awesome, and Daily Radar. The range filters lists, counts, and searches within those categories without deleting history or changing global search. The CLI and MCP can read this setting.
 - GitHub account switching: Keep multiple accounts and switch directly from Settings or the main-window avatar menu. Local data stays separate for each account, and the account page shows counts for starred repositories, notes, tags, and more.
 - Appearance settings: Preview themes, text sizes, and Dock icons on a dedicated page. Glass and Enamel follow the light or dark appearance, and Direct also offers the App Store icon.
-- iCloud sync: Continue organizing repositories across two Macs with the same iCloud and GitHub accounts. Off by default, it covers tag links, notes, read status, Knowledge Base state, and Release subscriptions; search history must be enabled separately.
+- iCloud sync: Sync custom tags and their assignments, repository notes, read status, Knowledge Base membership, and release subscription settings between two Macs using the same iCloud and GitHub accounts. Both Macs need Direct Pro. Sync is off by default. When enabled, it also syncs search history. Open Settings to check sync status, retry, or compare and resolve conflicting note versions.
 
 ### Improvements
 
-- Deep repository lists: Faster scrolling and loading through long lists, with avatars filling in after scrolling stops and quicker selection of repositories on deeper pages.
-- Sidebar idle performance: Reduces idle animations and pauses the contribution graph when the main window is fully covered or minimized. Repository selection still triggers a color transition.
+- Deep repository lists: Long lists load more smoothly as you scroll. Avatars fill in when scrolling stops, and repository details open faster even on later pages.
+- Sidebar idle performance: Unnecessary sidebar animations are reduced. The contribution animation pauses when the main window is fully covered or minimized, while the color transition still plays when you select a repository.
 - Settings navigation: Matching category icons make the sidebar, search results, page introductions, and in-settings links easier to scan in light and dark appearances.
 - Release attachment downloads: Attachments from Release subscriptions and Repository Insights save directly to Downloads, with numbered duplicates. Each row shows progress and lets you cancel, and saved files can be revealed in Finder.
 - Starring in Daily Picks: Click the star on a recommendation card or press S to star it. The card shows the result and lets you retry if it fails.
@@ -215,10 +215,10 @@ All notable changes to Starcat are summarized here for release notes.
 
 ### Fixes
 
-- Activity avatars: Unstar events show the repository avatar consistently with the detail view.
-- Activity timeline transitions: Entering from another category smoothly shows cached content without a skeleton flash.
-- Global search navigation: Repository cards fill the space naturally after a temporarily pinned search result is dismissed.
-- Repository category transitions: Returning to a previously visited category preserves loaded content and scroll position with a smooth transition.
+- Activity avatars: Unstar events now show the same repository avatar as the detail view.
+- Activity timeline transitions: Switching from another category shows cached content smoothly without flashing a skeleton placeholder.
+- Global search navigation: When a temporarily pinned search result is dismissed, regular cards fill the top of the list without leaving a gap or jumping to the previously pinned repository.
+- Repository category transitions: Returning to a previously visited category preserves loaded content and its original scroll position, with a smooth transition.
 - Gist file colors: Switching files in the detail pane now updates the sidebar and middle column to match the selected file.
 - Stars in repository details: The stats row stays in place when the starred state changes, and clicking Unstar opens the confirmation immediately.
 
